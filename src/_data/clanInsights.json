@@ -1,14 +1,14 @@
 {
   "clan": {
-    "clanScore": 130361,
-    "clanWarTrophies": 1540,
-    "donationsPerWeek": 0,
+    "clanScore": 130320,
+    "clanWarTrophies": 1560,
+    "donationsPerWeek": 1098,
     "memberCount": 42,
     "name": "POAP KINGS",
     "openSlots": 8,
     "tag": null
   },
-  "generatedAt": "2026-11-30T00:15:01Z",
+  "generatedAt": "2026-12-01T00:15:01Z",
   "headlineStats": [
     {
       "detail": "21 members are at 14k+",
@@ -23,19 +23,19 @@
       "value": 16
     },
     {
-      "detail": "200.7K total wins across roster",
+      "detail": "200.9K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 4778
+      "value": 4784
     },
     {
       "detail": "42 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1739.3
+      "value": 1740.2
     }
   ],
-  "latestSnapshotDate": "2026-11-29",
+  "latestSnapshotDate": "2026-11-30",
   "leaders": {
     "collection": [
       {
@@ -78,7 +78,7 @@
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 1982
+        "value": 1983
       },
       {
         "name": "sniperhendo",
@@ -119,15 +119,15 @@
         "value": 10
       },
       {
-        "name": "L-Drxgo⚡",
-        "role": "Elder",
-        "tag": "#2CY2RJL9G",
-        "value": 9
-      },
-      {
         "name": "Kurd Paraw",
         "role": "Elder",
         "tag": "#2G09Q20QC",
+        "value": 9
+      },
+      {
+        "name": "L-Drxgo⚡",
+        "role": "Elder",
+        "tag": "#2CY2RJL9G",
         "value": 9
       },
       {
@@ -151,9 +151,9 @@
         "value": 14000
       },
       {
-        "name": "raquaza",
+        "name": "King Levy",
         "role": "Co-Leader",
-        "tag": "#UL2V9QRG0",
+        "tag": "#U8RYG9Y2U",
         "value": 14000
       },
       {
@@ -163,15 +163,15 @@
         "value": 14000
       },
       {
-        "name": "TDuck",
+        "name": "OllieTurtle",
         "role": "Elder",
-        "tag": "#PLCCYUQL",
+        "tag": "#RJ9RRQPVU",
         "value": 14000
       },
       {
-        "name": "King Levy",
+        "name": "raquaza",
         "role": "Co-Leader",
-        "tag": "#U8RYG9Y2U",
+        "tag": "#UL2V9QRG0",
         "value": 14000
       },
       {
@@ -181,9 +181,9 @@
         "value": 14000
       },
       {
-        "name": "duki suzuki",
-        "role": "Member",
-        "tag": "#9QQLPJRLV",
+        "name": "Kurd Paraw",
+        "role": "Elder",
+        "tag": "#2G09Q20QC",
         "value": 14000
       }
     ],
@@ -199,54 +199,54 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25294
+        "value": 25306
       },
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 13887
+        "value": 13924
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11801
+        "value": 11806
       },
       {
         "name": "dez42",
         "role": "Elder",
         "tag": "#9Q9QRCPPU",
-        "value": 10285
+        "value": 10288
       },
       {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
-        "value": 7217
+        "value": 7218
       },
       {
         "name": "duki suzuki",
         "role": "Member",
         "tag": "#9QQLPJRLV",
-        "value": 6834
+        "value": 6842
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6616
+        "value": 6632
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 121.5,
-    "averageCollectionLevel": 1739.3,
-    "averageTrophies": 12319,
-    "averageWins": 4778,
+    "averageBadgeCount": 121.7,
+    "averageCollectionLevel": 1740.2,
+    "averageTrophies": 12308,
+    "averageWins": 4784,
     "averageYearsPlayed": 5.5,
     "medianTrophies": 13876,
-    "totalWins": 200694
+    "totalWins": 200937
   },
   "tenureDistribution": [
     {

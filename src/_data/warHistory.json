@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:15:01Z",
+  "generatedAt": "2026-12-01T00:15:01Z",
   "seasons": [
     {
       "averageRank": 1,
@@ -570,7 +570,7 @@
     {
       "averageRank": 1,
       "seasonId": 138,
-      "trophyChange": 60,
+      "trophyChange": 80,
       "weeks": [
         {
           "clanScore": 1480,
@@ -610,29 +610,42 @@
           "totalClans": 5,
           "trophyChange": 20,
           "weekLabel": "S138 W3"
+        },
+        {
+          "clanScore": 1540,
+          "createdDate": "20261130T094206.000Z",
+          "fame": 10000,
+          "finishTime": "20261129T094205.000Z",
+          "isColosseum": false,
+          "rank": 1,
+          "seasonId": 138,
+          "sectionIndex": 3,
+          "totalClans": 5,
+          "trophyChange": 20,
+          "weekLabel": "S138 W4"
         }
       ],
-      "wins": 3
+      "wins": 4
     }
   ],
   "summary": {
     "averageRank": 1,
     "latestWeek": {
-      "clanScore": 1520,
-      "createdDate": "20261123T094206.000Z",
+      "clanScore": 1540,
+      "createdDate": "20261130T094206.000Z",
       "fame": 10000,
-      "finishTime": "20261122T094204.000Z",
+      "finishTime": "20261129T094205.000Z",
       "isColosseum": false,
       "rank": 1,
       "seasonId": 138,
-      "sectionIndex": 2,
+      "sectionIndex": 3,
       "totalClans": 5,
       "trophyChange": 20,
-      "weekLabel": "S138 W3"
+      "weekLabel": "S138 W4"
     },
-    "totalWeeks": 41,
-    "trophyChange": 1540,
-    "wins": 41
+    "totalWeeks": 42,
+    "trophyChange": 1560,
+    "wins": 42
   },
   "weeks": [
     {
@@ -1167,6 +1180,19 @@
       "totalClans": 5,
       "trophyChange": 20,
       "weekLabel": "S138 W3"
+    },
+    {
+      "clanScore": 1540,
+      "createdDate": "20261130T094206.000Z",
+      "fame": 10000,
+      "finishTime": "20261129T094205.000Z",
+      "isColosseum": false,
+      "rank": 1,
+      "seasonId": 138,
+      "sectionIndex": 3,
+      "totalClans": 5,
+      "trophyChange": 20,
+      "weekLabel": "S138 W4"
     }
   ]
 }
