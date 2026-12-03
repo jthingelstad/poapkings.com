@@ -1,14 +1,14 @@
 {
   "clan": {
-    "clanScore": 130343,
+    "clanScore": 130389,
     "clanWarTrophies": 1560,
-    "donationsPerWeek": 2415,
+    "donationsPerWeek": 3554,
     "memberCount": 42,
     "name": "POAP KINGS",
     "openSlots": 8,
     "tag": null
   },
-  "generatedAt": "2026-12-02T00:15:01Z",
+  "generatedAt": "2026-12-03T00:15:01Z",
   "headlineStats": [
     {
       "detail": "21 members are at 14k+",
@@ -23,19 +23,19 @@
       "value": 16
     },
     {
-      "detail": "201.2K total wins across roster",
+      "detail": "201.5K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 4791
+      "value": 4797
     },
     {
       "detail": "42 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1740.8
+      "value": 1741.4
     }
   ],
-  "latestSnapshotDate": "2026-12-01",
+  "latestSnapshotDate": "2026-12-02",
   "leaders": {
     "collection": [
       {
@@ -66,7 +66,7 @@
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 2142
+        "value": 2143
       },
       {
         "name": "OllieTurtle",
@@ -95,15 +95,15 @@
         "value": 10
       },
       {
-        "name": "TDuck",
-        "role": "Elder",
-        "tag": "#PLCCYUQL",
-        "value": 10
-      },
-      {
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
+        "value": 10
+      },
+      {
+        "name": "TDuck",
+        "role": "Elder",
+        "tag": "#PLCCYUQL",
         "value": 10
       },
       {
@@ -151,9 +151,9 @@
         "value": 14000
       },
       {
-        "name": "TDuck",
+        "name": "L-Drxgo⚡",
         "role": "Elder",
-        "tag": "#PLCCYUQL",
+        "tag": "#2CY2RJL9G",
         "value": 14000
       },
       {
@@ -163,27 +163,27 @@
         "value": 14000
       },
       {
-        "name": "sniperhendo",
-        "role": "Member",
-        "tag": "#YC8LLR8Q2",
-        "value": 14000
-      },
-      {
         "name": "GLAS-eyes1034",
         "role": "Member",
         "tag": "#VQCPLY0GR",
         "value": 14000
       },
       {
-        "name": "L-Drxgo⚡",
-        "role": "Elder",
-        "tag": "#2CY2RJL9G",
-        "value": 14000
-      },
-      {
         "name": "duki suzuki",
         "role": "Member",
         "tag": "#9QQLPJRLV",
+        "value": 14000
+      },
+      {
+        "name": "canavar",
+        "role": "Member",
+        "tag": "#P2U0PC2UU",
+        "value": 14000
+      },
+      {
+        "name": "AHMOメŞΛDØW",
+        "role": "Member",
+        "tag": "#UVQ8RJYG9",
         "value": 14000
       }
     ],
@@ -193,25 +193,25 @@
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 25388
+        "value": 25389
       },
       {
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25340
+        "value": 25380
       },
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 13942
+        "value": 13949
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11806
+        "value": 11819
       },
       {
         "name": "dez42",
@@ -229,24 +229,24 @@
         "name": "duki suzuki",
         "role": "Member",
         "tag": "#9QQLPJRLV",
-        "value": 6864
+        "value": 6877
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6638
+        "value": 6663
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 121.7,
-    "averageCollectionLevel": 1740.8,
-    "averageTrophies": 12316,
-    "averageWins": 4791,
+    "averageBadgeCount": 122,
+    "averageCollectionLevel": 1741.4,
+    "averageTrophies": 12330,
+    "averageWins": 4797,
     "averageYearsPlayed": 5.5,
     "medianTrophies": 13876,
-    "totalWins": 201208
+    "totalWins": 201489
   },
   "tenureDistribution": [
     {
