@@ -1,54 +1,54 @@
 {
   "clan": {
-    "clanScore": 130246,
-    "clanWarTrophies": 1560,
-    "donationsPerWeek": 8144,
+    "clanScore": 129752,
+    "clanWarTrophies": 1660,
+    "donationsPerWeek": 941,
     "memberCount": 40,
     "name": "POAP KINGS",
     "openSlots": 10,
     "tag": null
   },
-  "generatedAt": "2026-12-07T00:15:01Z",
+  "generatedAt": "2026-12-08T00:15:01Z",
   "headlineStats": [
     {
-      "detail": "22 members are at 14k+",
+      "detail": "21 members are at 14k+",
       "key": "topTrophyPlayers",
       "label": "12k+ Trophy Players",
-      "value": 31
+      "value": 30
     },
     {
       "detail": "5 average years played",
       "key": "veterans",
       "label": "6+ Year Accounts",
-      "value": 16
+      "value": 15
     },
     {
-      "detail": "203.9K total wins across roster",
+      "detail": "198.1K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 5097
+      "value": 4952
     },
     {
       "detail": "40 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1775.3
+      "value": 1768.9
     }
   ],
-  "latestSnapshotDate": "2026-12-06",
+  "latestSnapshotDate": "2026-12-07",
   "leaders": {
     "collection": [
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 2255
+        "value": 2257
       },
       {
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 2237
+        "value": 2239
       },
       {
         "name": "Kurd Paraw",
@@ -89,6 +89,12 @@
     ],
     "tenure": [
       {
+        "name": "TDuck",
+        "role": "Elder",
+        "tag": "#PLCCYUQL",
+        "value": 10
+      },
+      {
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
@@ -98,12 +104,6 @@
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 10
-      },
-      {
-        "name": "TDuck",
-        "role": "Elder",
-        "tag": "#PLCCYUQL",
         "value": 10
       },
       {
@@ -131,23 +131,17 @@
         "value": 9
       },
       {
-        "name": "duki suzuki",
+        "name": "canavar",
         "role": "Member",
-        "tag": "#9QQLPJRLV",
+        "tag": "#P2U0PC2UU",
         "value": 8
       }
     ],
     "trophies": [
       {
-        "name": "Aaqib Javed",
-        "role": "Elder",
-        "tag": "#2G2RPVPP",
-        "value": 14000
-      },
-      {
-        "name": "duki suzuki",
+        "name": "sniperhendo",
         "role": "Member",
-        "tag": "#9QQLPJRLV",
+        "tag": "#YC8LLR8Q2",
         "value": 14000
       },
       {
@@ -157,33 +151,39 @@
         "value": 14000
       },
       {
-        "name": "Vijay",
-        "role": "Co-Leader",
-        "tag": "#C920YGLC2",
-        "value": 14000
-      },
-      {
-        "name": "King Levy",
-        "role": "Co-Leader",
-        "tag": "#U8RYG9Y2U",
-        "value": 14000
-      },
-      {
-        "name": "raquaza",
-        "role": "Co-Leader",
-        "tag": "#UL2V9QRG0",
-        "value": 14000
-      },
-      {
         "name": "The Joesma",
         "role": "Member",
         "tag": "#PR8YLQ2CV",
         "value": 14000
       },
       {
-        "name": "canavar",
+        "name": "GLAS-eyes1034",
         "role": "Member",
-        "tag": "#P2U0PC2UU",
+        "tag": "#VQCPLY0GR",
+        "value": 14000
+      },
+      {
+        "name": "TDuck",
+        "role": "Elder",
+        "tag": "#PLCCYUQL",
+        "value": 14000
+      },
+      {
+        "name": "Vijay",
+        "role": "Co-Leader",
+        "tag": "#C920YGLC2",
+        "value": 14000
+      },
+      {
+        "name": "ryguy67",
+        "role": "Elder",
+        "tag": "#V8Q8PUL0U",
+        "value": 14000
+      },
+      {
+        "name": "sikander sidhu",
+        "role": "Elder",
+        "tag": "#JYRQ8U92C",
         "value": 14000
       }
     ],
@@ -193,7 +193,7 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25443
+        "value": 25444
       },
       {
         "name": "Fullboat",
@@ -205,48 +205,48 @@
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 13992
+        "value": 14000
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11821
+        "value": 11827
       },
       {
         "name": "dez42",
         "role": "Elder",
         "tag": "#9Q9QRCPPU",
-        "value": 10306
+        "value": 10307
       },
       {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
-        "value": 7243
-      },
-      {
-        "name": "duki suzuki",
-        "role": "Member",
-        "tag": "#9QQLPJRLV",
-        "value": 6912
+        "value": 7244
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6779
+        "value": 6783
+      },
+      {
+        "name": "OllieTurtle",
+        "role": "Elder",
+        "tag": "#RJ9RRQPVU",
+        "value": 6477
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 124.7,
-    "averageCollectionLevel": 1775.3,
-    "averageTrophies": 12664,
-    "averageWins": 5097,
+    "averageBadgeCount": 124.5,
+    "averageCollectionLevel": 1768.9,
+    "averageTrophies": 12551,
+    "averageWins": 4952,
     "averageYearsPlayed": 5.4,
     "medianTrophies": 14000,
-    "totalWins": 203884
+    "totalWins": 198076
   },
   "tenureDistribution": [
     {
@@ -258,11 +258,11 @@
       "label": "3-4.9 years"
     },
     {
-      "count": 4,
+      "count": 5,
       "label": "5-6.9 years"
     },
     {
-      "count": 14,
+      "count": 13,
       "label": "7+ years"
     }
   ],
@@ -272,7 +272,7 @@
       "label": "<9k"
     },
     {
-      "count": 3,
+      "count": 4,
       "label": "9k-10.9k"
     },
     {
@@ -284,7 +284,7 @@
       "label": "12k-13.9k"
     },
     {
-      "count": 22,
+      "count": 21,
       "label": "14k+"
     }
   ]
