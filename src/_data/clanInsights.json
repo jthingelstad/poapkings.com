@@ -1,41 +1,41 @@
 {
   "clan": {
-    "clanScore": 131077,
+    "clanScore": 130219,
     "clanWarTrophies": 1660,
-    "donationsPerWeek": 4528,
-    "memberCount": 43,
+    "donationsPerWeek": 5308,
+    "memberCount": 42,
     "name": "POAP KINGS",
-    "openSlots": 7,
+    "openSlots": 8,
     "tag": null
   },
-  "generatedAt": "2026-12-12T00:15:01Z",
+  "generatedAt": "2026-12-13T00:15:01Z",
   "headlineStats": [
     {
-      "detail": "22 members are at 14k+",
+      "detail": "21 members are at 14k+",
       "key": "topTrophyPlayers",
       "label": "12k+ Trophy Players",
-      "value": 31
+      "value": 30
     },
     {
       "detail": "5 average years played",
       "key": "veterans",
       "label": "6+ Year Accounts",
-      "value": 17
+      "value": 16
     },
     {
-      "detail": "204.4K total wins across roster",
+      "detail": "200.9K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 4753
+      "value": 4783
     },
     {
-      "detail": "42 members at 1k+",
+      "detail": "41 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1728.1
+      "value": 1727.6
     }
   ],
-  "latestSnapshotDate": "2026-12-11",
+  "latestSnapshotDate": "2026-12-12",
   "leaders": {
     "collection": [
       {
@@ -48,7 +48,7 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 2239
+        "value": 2242
       },
       {
         "name": "Kurd Paraw",
@@ -95,15 +95,15 @@
         "value": 10
       },
       {
-        "name": "TDuck",
-        "role": "Elder",
-        "tag": "#PLCCYUQL",
-        "value": 10
-      },
-      {
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
+        "value": 10
+      },
+      {
+        "name": "TDuck",
+        "role": "Elder",
+        "tag": "#PLCCYUQL",
         "value": 10
       },
       {
@@ -131,17 +131,35 @@
         "value": 9
       },
       {
-        "name": "canavar",
-        "role": "Member",
-        "tag": "#P2U0PC2UU",
+        "name": "dez42",
+        "role": "Elder",
+        "tag": "#9Q9QRCPPU",
         "value": 8
       }
     ],
     "trophies": [
       {
-        "name": "GLAS-eyes1034",
+        "name": "The Joesma",
         "role": "Member",
-        "tag": "#VQCPLY0GR",
+        "tag": "#PR8YLQ2CV",
+        "value": 14000
+      },
+      {
+        "name": "Fullboat",
+        "role": "Elder",
+        "tag": "#8U2P0JPR",
+        "value": 14000
+      },
+      {
+        "name": "raquaza",
+        "role": "Co-Leader",
+        "tag": "#UL2V9QRG0",
+        "value": 14000
+      },
+      {
+        "name": "OllieTurtle",
+        "role": "Elder",
+        "tag": "#RJ9RRQPVU",
         "value": 14000
       },
       {
@@ -157,33 +175,15 @@
         "value": 14000
       },
       {
+        "name": "dez42",
+        "role": "Elder",
+        "tag": "#9Q9QRCPPU",
+        "value": 14000
+      },
+      {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 14000
-      },
-      {
-        "name": "Fullboat",
-        "role": "Elder",
-        "tag": "#8U2P0JPR",
-        "value": 14000
-      },
-      {
-        "name": "TDuck",
-        "role": "Elder",
-        "tag": "#PLCCYUQL",
-        "value": 14000
-      },
-      {
-        "name": "ryguy67",
-        "role": "Elder",
-        "tag": "#V8Q8PUL0U",
-        "value": 14000
-      },
-      {
-        "name": "Kurd Paraw",
-        "role": "Member",
-        "tag": "#2G09Q20QC",
         "value": 14000
       }
     ],
@@ -193,60 +193,60 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25473
+        "value": 25492
       },
       {
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 25416
+        "value": 25434
       },
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 14055
+        "value": 14077
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11856
+        "value": 11868
       },
       {
         "name": "dez42",
         "role": "Elder",
         "tag": "#9Q9QRCPPU",
-        "value": 10333
+        "value": 10334
       },
       {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
-        "value": 7261
+        "value": 7263
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6823
+        "value": 6836
       },
       {
         "name": "OllieTurtle",
         "role": "Elder",
         "tag": "#RJ9RRQPVU",
-        "value": 6493
+        "value": 6527
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 121.2,
-    "averageCollectionLevel": 1728.1,
-    "averageTrophies": 12239,
-    "averageWins": 4753,
-    "averageYearsPlayed": 5.4,
-    "medianTrophies": 14000,
-    "totalWins": 204392
+    "averageBadgeCount": 121.4,
+    "averageCollectionLevel": 1727.6,
+    "averageTrophies": 12208,
+    "averageWins": 4783,
+    "averageYearsPlayed": 5.3,
+    "medianTrophies": 13876,
+    "totalWins": 200871
   },
   "tenureDistribution": [
     {
@@ -258,7 +258,7 @@
       "label": "3-4.9 years"
     },
     {
-      "count": 6,
+      "count": 5,
       "label": "5-6.9 years"
     },
     {
@@ -284,7 +284,7 @@
       "label": "12k-13.9k"
     },
     {
-      "count": 22,
+      "count": 21,
       "label": "14k+"
     }
   ]
