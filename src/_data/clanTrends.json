@@ -1,7 +1,7 @@
 {
   "firstDate": "2026-03-11",
-  "generatedAt": "2026-12-13T00:15:01Z",
-  "latestDate": "2026-12-12",
+  "generatedAt": "2026-12-14T00:15:01Z",
+  "latestDate": "2026-12-13",
   "series": [
     {
       "averageCollectionLevel": null,
@@ -3728,6 +3728,24 @@
       "openSlots": 8,
       "totalTrophies": 512724,
       "trackedMembers": 42
+    },
+    {
+      "averageCollectionLevel": 1733,
+      "averageTrophies": 12184,
+      "averageWins": 4761,
+      "averageYearsPlayed": 5.2,
+      "clanScore": 130772,
+      "clanWarTrophies": 1660,
+      "count12000Plus": 30,
+      "count14000Plus": 21,
+      "count6YearsPlus": 16,
+      "countCollection1000Plus": 42,
+      "date": "2026-12-13",
+      "donationsPerWeek": 0,
+      "memberCount": 43,
+      "openSlots": 7,
+      "totalTrophies": 523899,
+      "trackedMembers": 43
     }
   ]
 }
