@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:15:01Z",
+  "generatedAt": "2026-12-15T00:15:01Z",
   "seasons": [
     {
       "averageRank": 1,
@@ -639,26 +639,47 @@
         }
       ],
       "wins": 5
+    },
+    {
+      "averageRank": 1,
+      "seasonId": 139,
+      "trophyChange": 20,
+      "weeks": [
+        {
+          "clanScore": 1660,
+          "createdDate": "20261214T094206.000Z",
+          "fame": 10000,
+          "finishTime": "20261213T094205.000Z",
+          "isColosseum": false,
+          "rank": 1,
+          "seasonId": 139,
+          "sectionIndex": 0,
+          "totalClans": 5,
+          "trophyChange": 20,
+          "weekLabel": "S139 W1"
+        }
+      ],
+      "wins": 1
     }
   ],
   "summary": {
     "averageRank": 1,
     "latestWeek": {
-      "clanScore": 1560,
-      "createdDate": "20261207T094326.000Z",
-      "fame": 24350,
-      "finishTime": "19691231T235959.000Z",
-      "isColosseum": true,
+      "clanScore": 1660,
+      "createdDate": "20261214T094206.000Z",
+      "fame": 10000,
+      "finishTime": "20261213T094205.000Z",
+      "isColosseum": false,
       "rank": 1,
-      "seasonId": 138,
-      "sectionIndex": 4,
+      "seasonId": 139,
+      "sectionIndex": 0,
       "totalClans": 5,
-      "trophyChange": 100,
-      "weekLabel": "S138 W5"
+      "trophyChange": 20,
+      "weekLabel": "S139 W1"
     },
-    "totalWeeks": 43,
-    "trophyChange": 1660,
-    "wins": 43
+    "totalWeeks": 44,
+    "trophyChange": 1680,
+    "wins": 44
   },
   "weeks": [
     {
@@ -1219,6 +1240,19 @@
       "totalClans": 5,
       "trophyChange": 100,
       "weekLabel": "S138 W5"
+    },
+    {
+      "clanScore": 1660,
+      "createdDate": "20261214T094206.000Z",
+      "fame": 10000,
+      "finishTime": "20261213T094205.000Z",
+      "isColosseum": false,
+      "rank": 1,
+      "seasonId": 139,
+      "sectionIndex": 0,
+      "totalClans": 5,
+      "trophyChange": 20,
+      "weekLabel": "S139 W1"
     }
   ]
 }
