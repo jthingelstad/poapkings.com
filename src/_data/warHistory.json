@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:15:01Z",
+  "generatedAt": "2026-12-22T00:15:01Z",
   "seasons": [
     {
       "averageRank": 1,
@@ -643,7 +643,7 @@
     {
       "averageRank": 1,
       "seasonId": 139,
-      "trophyChange": 20,
+      "trophyChange": 40,
       "weeks": [
         {
           "clanScore": 1660,
@@ -657,29 +657,42 @@
           "totalClans": 5,
           "trophyChange": 20,
           "weekLabel": "S139 W1"
+        },
+        {
+          "clanScore": 1680,
+          "createdDate": "20261221T094206.000Z",
+          "fame": 10000,
+          "finishTime": "20261220T094204.000Z",
+          "isColosseum": false,
+          "rank": 1,
+          "seasonId": 139,
+          "sectionIndex": 1,
+          "totalClans": 5,
+          "trophyChange": 20,
+          "weekLabel": "S139 W2"
         }
       ],
-      "wins": 1
+      "wins": 2
     }
   ],
   "summary": {
     "averageRank": 1,
     "latestWeek": {
-      "clanScore": 1660,
-      "createdDate": "20261214T094206.000Z",
+      "clanScore": 1680,
+      "createdDate": "20261221T094206.000Z",
       "fame": 10000,
-      "finishTime": "20261213T094205.000Z",
+      "finishTime": "20261220T094204.000Z",
       "isColosseum": false,
       "rank": 1,
       "seasonId": 139,
-      "sectionIndex": 0,
+      "sectionIndex": 1,
       "totalClans": 5,
       "trophyChange": 20,
-      "weekLabel": "S139 W1"
+      "weekLabel": "S139 W2"
     },
-    "totalWeeks": 44,
-    "trophyChange": 1680,
-    "wins": 44
+    "totalWeeks": 45,
+    "trophyChange": 1700,
+    "wins": 45
   },
   "weeks": [
     {
@@ -1253,6 +1266,19 @@
       "totalClans": 5,
       "trophyChange": 20,
       "weekLabel": "S139 W1"
+    },
+    {
+      "clanScore": 1680,
+      "createdDate": "20261221T094206.000Z",
+      "fame": 10000,
+      "finishTime": "20261220T094204.000Z",
+      "isColosseum": false,
+      "rank": 1,
+      "seasonId": 139,
+      "sectionIndex": 1,
+      "totalClans": 5,
+      "trophyChange": 20,
+      "weekLabel": "S139 W2"
     }
   ]
 }
