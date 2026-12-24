@@ -65,20 +65,21 @@ extraScript: /members-promo.js
     <div class="pk-grid-2 pk-setup-grid">
       {%- set elderSteps = [
         { n: '1', title: 'Who is considered',
-          body: 'You need 28+ days in the clan, and you need to still be competing: at least one war day with a deck played in the last 14 days, or 5 or more ranked battles in the last 14.' },
+          body: 'You need 28 days in the clan, and any one of these over the last two weeks: 8 war decks played, 20 ranked battles, or an average of 64 cards donated a week.' },
         { n: '2', title: 'What is scored',
-          body: 'Three things, each ranked against the rest of the clan — war rate (decks used out of decks available over 28 days), ranked battles played, and donations averaged over four weeks. Competing is 65% of your score and donations are 35%. Within the competing half war leads, and ranked fills part of what war leaves, so doing both beats doing either. Finishing a war day counts extra: all four decks is worth about 2.7x two decks, not 2x. Doing none of something scores zero for it.' },
+          body: 'Three things, each ranked against the clan\'s other members and Elders. Clan Wars is 70% of your score: war decks played out of the decks asked for over the last four war weeks. Ranked battles are 15% and donations are 15%, both over the last four weeks. Doing none of something scores zero for it.' },
         { n: '3', title: 'How many Elders',
-          body: 'Two players too close to separate can both get in, up to ' + elderCeil + '. If nobody has earned it the count simply sits lower — nobody is promoted to hit a number. Sitting above the target is safe: the badge is lost by stopping playing, or by being clearly out-ranked. A near-tie keeps the current Elder — unless the member challenging them has been in the clan longer. Time served never earns Elder on its own, but it settles a close call.' },
+          body: 'Two players too close to separate can both get in, up to ' + elderCeil + '. If nobody has earned it the count simply sits lower: nobody is promoted to hit a number. Sitting above the target is safe: the badge is lost by falling below all three minimums, or by being clearly out-ranked. A near-tie keeps the current Elder, unless the member challenging them has been in the clan longer. Time served never earns Elder on its own, but it settles a close call.' },
         { n: '4', title: 'Sustained, not a snapshot',
-          body: 'Qualifying once does nothing. It takes three qualifying weeks in a row before a promotion even reaches leadership, who make the final call. Going the other way, walking away from war and ranked entirely costs the badge in two weeks; losing it to a higher-ranked member takes three.' }
+          body: 'Elixir reviews the clan when each war week closes. It takes three qualifying reviews before a promotion even reaches leadership, who make the final call. Going the other way, missing the minimums costs the badge after two reviews; losing it to a higher-ranked member takes three.' }
       ] -%}
       {%- for e in elderSteps %}
       {{ numberedCard(e.n, e.title, e.body) }}
       {%- endfor %}
     </div>
-    <p class="pk-promo-intro">Short version: play war, play ranked, donate steadily, and keep
-      it up for a month. That is the whole thing.</p>
+    <p class="pk-promo-intro">Short version: play war above all, play ranked, donate steadily, and keep
+      it up for a month. These are the clan's own rules in Elixir, where members can see
+      where they stand.</p>
   </section>
 
   <!-- promo tools -->
