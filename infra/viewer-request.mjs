@@ -5,7 +5,7 @@
 // before anything else runs.
 //
 // Redirects are real 301s. Their map is the build's _redirects.json (every page the build writes with a
-// meta refresh: /elixir-mcp/ and /discord/ today; eleventy.config.js collects them), copied into the
+// meta refresh: /elixir-mcp/, /elixir-drop/free-pass/ and /discord/ today; eleventy.config.js collects them), copied into the
 // distribution's key value store by each deploy, so a redirect page added to the build needs no
 // infrastructure change. A redirect keeps the query string as the viewer sent it.
 //
