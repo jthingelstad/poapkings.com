@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { build } from "esbuild";
 import { clanWarLeague } from "./scripts/clan-war-league.js";
 import { formatDate, formatUpdated } from "./scripts/format-date.js";
+import { homeScatterPoints } from "./scripts/home-scatter.js";
 
 const clientOutputDir = ".cache/client";
 
@@ -165,13 +166,7 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addFilter("homeScatter", (members) =>
-    (members || []).map((m) => {
-      const collection = Math.min(2200, Math.max(1000, m.collectionLevel));
-      const trophies = Math.min(14000, Math.max(9500, m.trophies));
-      const cx = 60 + ((collection - 1000) / 1200) * 630;
-      const cy = 222 - ((trophies - 9500) / 4500) * 190;
-      return { cx: cx.toFixed(1), cy: cy.toFixed(1), fill: roleDotColor(m.role) };
-    }),
+    homeScatterPoints(members).map((p) => ({ cx: p.cx, cy: p.cy, fill: roleDotColor(p.role) })),
   );
 
   eleventyConfig.addFilter("cwlTier", clanWarLeague);
