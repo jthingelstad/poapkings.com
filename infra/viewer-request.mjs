@@ -49,7 +49,9 @@ async function handler(event) {
     } catch (missing) {}
     if (to) return moved(to + search(request.querystring));
   }
-  if (bare) return moved(path + search(request.querystring));
+  // A relative Location that starts with two slashes (or a slash and a backslash) names another host
+  // to a browser, so the slash form of "//example.com/x" is sent with one leading slash.
+  if (bare) return moved(path.replace(/^[\\/\\\\]+/, '/') + search(request.querystring));
   if (uri.endsWith('/')) request.uri = uri + 'index.html';
   return request;
 }
