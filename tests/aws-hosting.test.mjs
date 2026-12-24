@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { viewerRequestCode, FILES } from "../infra/viewer-request.mjs";
 import { certificate, site, delivery } from "../infra/templates.mjs";
-import { cacheControlFor, contentTypeFor, publishPlan } from "../scripts/publish-plan.mjs";
+import { cacheControlFor, contentTypeFor, metadataDiffers, publishPlan } from "../scripts/publish-plan.mjs";
 
 const store = {
   "/elixir-mcp/": "/elixir/",
@@ -162,4 +162,12 @@ test("with no 'unsafe-eval' in the script policy, PixiJS loads its eval-free pat
   // Without it, Application.init throws under the policy and no star burst plays (2026-11-07).
   const gamify = readFileSync("src/gamify.js", "utf8");
   assert.match(gamify, /import\('pixi\.js\/unsafe-eval'\)\.then\(function\(\)\{ return import\('pixi\.js'\) \}\)/);
+});
+
+test("an unchanged file is uploaded again when its type or caching changed", () => {
+  const file = { key: "roster.js", contentType: contentTypeFor("roster.js"), cacheControl: cacheControlFor("roster.js") };
+  assert.equal(metadataDiffers(file, { ContentType: file.contentType, CacheControl: file.cacheControl }), false);
+  assert.equal(metadataDiffers(file, { ContentType: file.contentType, CacheControl: "public, max-age=300, s-maxage=86400" }), true);
+  assert.equal(metadataDiffers(file, { ContentType: "text/plain", CacheControl: file.cacheControl }), true);
+  assert.equal(metadataDiffers(file, { ContentType: file.contentType }), true);
 });

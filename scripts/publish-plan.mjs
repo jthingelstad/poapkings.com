@@ -71,3 +71,7 @@ export function publishPlan(root) {
       return { key, path, contentType: contentTypeFor(key, head), cacheControl: cacheControlFor(key) };
     });
 }
+
+// Whether an object already in the bucket (a HeadObject answer) carries other headers than the plan
+// gives the file now. The bytes are compared apart, by MD5.
+export const metadataDiffers = (file, head) => head.CacheControl !== file.cacheControl || head.ContentType !== file.contentType;

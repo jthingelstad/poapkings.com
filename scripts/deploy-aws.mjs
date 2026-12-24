@@ -7,19 +7,20 @@
 // identity. Either way it refuses to publish when the site stack's live template differs from
 // infra/generated/site.json: infrastructure changes go out first, on their own (`npm run infra -- site`).
 //
-//   node scripts/deploy-aws.mjs          upload what changed (by MD5) and remove what is gone
-//   node scripts/deploy-aws.mjs --all    upload every file, after a change to publish-plan.mjs
+//   node scripts/deploy-aws.mjs          upload what changed (by MD5, or by the type and caching
+//                                        publish-plan.mjs gives it) and remove what is gone
+//   node scripts/deploy-aws.mjs --all    upload every file
 //   node scripts/deploy-aws.mjs --sync-redirects    read and correct the redirect store even if the map is unchanged
 import { CloudFormationClient, DescribeStacksCommand, GetTemplateCommand } from '@aws-sdk/client-cloudformation';
 import { CloudFrontClient, CreateInvalidationCommand, waitUntilInvalidationCompleted } from '@aws-sdk/client-cloudfront';
-import { DeleteObjectsCommand, ListObjectsV2Command, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
+import { DeleteObjectsCommand, HeadObjectCommand, ListObjectsV2Command, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { GetCallerIdentityCommand, STSClient } from '@aws-sdk/client-sts';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
 import { setTimeout as delay } from 'node:timers/promises';
-import { publishPlan } from './publish-plan.mjs';
+import { metadataDiffers, publishPlan } from './publish-plan.mjs';
 import { staleKeys, syncRedirectsIfChanged } from './redirect-record.mjs';
 
 const ROOT = '_site';
@@ -67,6 +68,16 @@ do {
 } while (token);
 const md5 = (path) => createHash('md5').update(readFileSync(path)).digest('hex');
 const changed = plan.filter((file) => all || existing.get(file.key) !== md5(file.path));
+// A file whose bytes are the same can still be owed a new Content-Type or Cache-Control: S3 keeps the
+// headers it was uploaded with, so a change to publish-plan.mjs reaches it only by another upload.
+const chosen = new Set(changed);
+const same = plan.filter((file) => !chosen.has(file));
+for (let i = 0; i < same.length; i += 16) {
+  const heads = await Promise.all(same.slice(i, i + 16).map((file) => s3.send(new HeadObjectCommand({ Bucket: bucket, Key: file.key }))));
+  heads.forEach((head, n) => {
+    if (metadataDiffers(same[i + n], head)) changed.push(same[i + n]);
+  });
+}
 // Files before pages and the front page last (publishPlan's order), a batch at a time.
 for (let i = 0; i < changed.length; i += 16) {
   await Promise.all(
