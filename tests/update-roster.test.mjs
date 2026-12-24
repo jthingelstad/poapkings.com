@@ -6,6 +6,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   PROFILE_FIELD_NAMES,
+  assertHomeClan,
   buildClanPayload,
   clanNetworkPayload,
   memberPayload,
@@ -157,4 +158,20 @@ test("the data path never calls Elixir", () => {
   for (const file of ["scripts/update-roster.js", "scripts/clash-data-store.js"]) {
     assert.doesNotMatch(readFileSync(file, "utf8"), /elixir\.poapkings\.com|ELIXIR_API_KEY/, file);
   }
+});
+
+test("a clan answer that is not a plausible roster is refused before anything is written", () => {
+  const member = { tag: "#P0LYQ2GV", trophies: 9000 };
+  const good = { tag: "#J2RGCRVG", members: 2, memberList: [member, member] };
+  assert.doesNotThrow(() => assertHomeClan(good, "J2RGCRVG"));
+  assert.doesNotThrow(() => assertHomeClan({ tag: "#J2RGCRVG", memberList: [member] }, "#j2rgcrvg"));
+  assert.throws(() => assertHomeClan({ ...good, tag: "#GCYQR9VY" }, "J2RGCRVG"), /not #J2RGCRVG/);
+  assert.throws(() => assertHomeClan({}, "J2RGCRVG"), /\(none\)/);
+  assert.throws(() => assertHomeClan({ tag: "#J2RGCRVG", members: 0, memberList: [] }, "J2RGCRVG"), /0 members/);
+  assert.throws(() => assertHomeClan({ tag: "#J2RGCRVG", members: 42 }, "J2RGCRVG"), /0 members/);
+  assert.throws(
+    () => assertHomeClan({ tag: "#J2RGCRVG", memberList: Array.from({ length: 51 }, () => member) }, "J2RGCRVG"),
+    /51 members/,
+  );
+  assert.throws(() => assertHomeClan({ ...good, members: 40 }, "J2RGCRVG"), /says 40 members but lists 2/);
 });

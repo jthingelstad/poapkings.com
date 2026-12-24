@@ -16,6 +16,7 @@ import { clanWarLeague } from "./clan-war-league.js";
 
 const API_BASE = "https://api.clashroyale.com/v1";
 const PROFILE_FETCH_CONCURRENCY = 5;
+const FETCH_TIMEOUT_MS = 30_000;
 const VALID_TAG_CHARS = new Set("0289PYLQGRJCUV".split(""));
 const ROLE_MAP = {
   leader: "Leader",
@@ -290,6 +291,25 @@ export function buildClanPayload(clanData) {
   };
 }
 
+// A 200 from the API is not yet a roster. The scheduled refresh checks the
+// result again before it lands (otto-ops refresh_poapkings_site.py); this
+// keeps a hand run from writing an empty or foreign clan over the site's data.
+export function assertHomeClan(clanData, clanTag) {
+  const tag = clanData?.tag ? normalizeTag(clanData.tag) : "";
+  if (tag !== normalizeTag(clanTag)) {
+    throw new Error(`Clash Royale API answered for clan #${tag || "(none)"}, not #${normalizeTag(clanTag)}; nothing written.`);
+  }
+  const members = Array.isArray(clanData.memberList) ? clanData.memberList : [];
+  if (members.length < 1 || members.length > 50) {
+    throw new Error(`Clan #${tag} came back with ${members.length} members in memberList (expected 1 to 50); nothing written.`);
+  }
+  if (clanData.members !== undefined && clanData.members !== members.length) {
+    throw new Error(
+      `Clan #${tag} says ${clanData.members} members but lists ${members.length}; nothing written.`,
+    );
+  }
+}
+
 export function buildRosterPayload(clanData, now, profileByTag, previousRoster) {
   const previousByTag = previousMembersByTag(previousRoster);
   const members = (clanData.memberList || [])
@@ -342,6 +362,7 @@ async function fetchApi(url, apiKey, description) {
       Authorization: `Bearer ${apiKey}`,
       "User-Agent": "poapkings.com-roster-updater",
     },
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
   if (!response.ok) {
     const body = await response.text();
@@ -437,7 +458,8 @@ async function readClashRoyale({ clanTag, envPaths, skipProfiles, skipWars, prev
     skipWars ? { items: [] } : fetchRiverRaceLog(clanTag, apiKey),
     ...sisterTags.map((tag) => fetchClan(tag, apiKey)),
   ]);
-  const clanMembers = clanData.memberList || [];
+  assertHomeClan(clanData, clanTag);
+  const clanMembers = clanData.memberList;
   const profileByTag = skipProfiles ? new Map() : await fetchPlayerProfiles(clanMembers, apiKey);
   return {
     clanData,
