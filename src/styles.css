@@ -961,6 +961,10 @@ a:hover{ color:#f5c84c }
 /* ── Header ─────────────────────────────────────────────── */
 .site-head{
   position:sticky; top:0; z-index:50;
+  /* The star flash grows past the badge, which on a phone sits near the
+     right edge: unclipped it widened the whole page for a moment. `clip`
+     leaves the vertical axis and the sticky position alone. */
+  overflow-x:clip;
   backdrop-filter:blur(14px);
   background:rgba(7,6,16,.72);
   border-bottom:1px solid rgba(215,200,255,.1);
