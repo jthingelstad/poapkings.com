@@ -120,6 +120,7 @@ test("the build: every file is typed, and the redirect map is its meta-refresh p
   assert.equal(redirects["/elixir-mcp/"], "/elixir/");
   assert.equal(redirects["/elixir-drop/free-pass/"], "/elixir-drop/");
   assert.match(redirects["/discord/"], /^https:\/\/discord\.gg\//);
+  assert.equal(redirects["/recognition/"], "https://elixir.poapkings.com/clan/J2RGCRVG/standings");
   for (const file of plan.filter((f) => f.key.endsWith("index.html"))) {
     const refresh = /http-equiv="refresh"/i.test(readFileSync(file.path, "utf8"));
     const url = `/${file.key.replace(/index\.html$/, "")}`;

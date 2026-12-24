@@ -23,7 +23,7 @@ Static multi-page site for the POAP KINGS Clash Royale clan, built with Eleventy
 - `src/clans.njk` → `/clans/`, a redirect to `/` (the three-clan page was retired with the sister clans, 2026-12-24)
 - `src/elixir-drop.njk` → `/elixir-drop/`
 - `src/elixir-drop-free-pass.njk` → `/elixir-drop/free-pass/`, a redirect to `/elixir-drop/`; the Drop Free Pass Challenge was dropped on 2026-11-02
-- `src/recognition.njk` → `/recognition/`
+- `src/recognition.njk` → `/recognition/`, a redirect to https://elixir.poapkings.com/clan/J2RGCRVG/standings (Jamie, 2026-12-24: the clan page on Elixir is the new place for this). No page here shows season honors; `src/_data/recognition.json` is served only as the archived `/data/recognition.json`, through Season 135
 - `src/404.njk` → custom 404 page
 
 The former `/wars/` and `/vault/` pages are retired. Do not add them to navigation, sitemaps, operator checks, or documentation unless the product decision is explicitly reversed. `src/_data/warHistory.json` remains an updater-owned historical export and is not a public endpoint.
@@ -39,7 +39,7 @@ The former `/wars/` and `/vault/` pages are retired. Do not add them to navigati
 - `src/_data/clanInsights.json` — Aggregate roster metrics.
 - `src/_data/clanTrends.json` — Historical clan series.
 - `src/_data/rosterExplorer.json` — Visualization-ready current roster rows.
-- `src/_data/recognition.json` — Privacy-safe completed-season honors imported read-only from elixir-bot's frozen database (paused at S135).
+- `src/_data/recognition.json` — Privacy-safe completed-season honors imported read-only from elixir-bot's frozen database (ends at S135). No page reads it since 2026-12-24; it is served only as `/data/recognition.json`.
 - `src/_data/warHistory.json` — Retained updater-owned river-race history.
 - `src/_data/clanNetwork.json` — Updater-owned facts for any other clan listed in `ourClans.json`, keyed by tag. Empty since the sister clans shut down (2026-12-24); no page reads it.
 - `src/_data/ourClans.json` — Hand-maintained identity of POAP KINGS (name, tag, logo, kind, motto, pitch). It lists one clan: the sister clans Ship It! and Elixir Kings shut down (Jamie, 2026-12-24). The updater reads every other clan listed here, so the list stays the source of what it fetches. Not updater-owned.
@@ -120,7 +120,7 @@ git switch main && git pull --ff-only   # once merged
 - `formatDate`, `formatUpdated`, `formatNumber`, `formatYearsPlayed`, `formatDecimal`
 - `sumBy`, `whereRole`, `sortByDesc`, `sortByRank`, `take`
 - `roleClass`, `homeScatter`, `timelineSeries`, `explorerMembers`, `cwlTier`
-- `memberSlug`, `memberHonors`, `playerTag`, `jsonForScript`, `quoteText`, `bust`
+- `memberSlug`, `playerTag`, `jsonForScript`, `quoteText`, `bust`
 
 Remove filters when their last template consumer is removed.
 
@@ -155,7 +155,7 @@ Completed recognition is a separate, deliberately non-daily workflow:
 npm run update-recognition
 ```
 
-It opens `ELIXIR_DB_PATH`, a restored copy of elixir-bot's frozen `elixir-v51.db` (the bot's checkout was removed on 2026-10-20), read-only and updates only `src/_data/recognition.json` from Elixir's durable, closed-season awards ledger. `npm --silent run update-recognition -- --check` is the non-writing freshness probe; exit `2` means the projection would change. Publishing it is a pull request like any other change: on a clean `main`, `git switch -c data/recognition-<YYYY-MM-DD>`, run the importer, commit only `src/_data/recognition.json`, and land it as in *Landing changes*; the site updates when the merge's `deploy-aws` job succeeds. It is run by hand in a session (the agent team that once ran it was retired on 2026-11-09), and is paused at S135. This workflow does not broaden `OPERATOR.md` and must not add website publishing back to Elixir.
+It opens `ELIXIR_DB_PATH`, a restored copy of elixir-bot's frozen `elixir-v51.db` (the bot's checkout was removed on 2026-10-20), read-only and updates only `src/_data/recognition.json` from Elixir's durable, closed-season awards ledger. `npm --silent run update-recognition -- --check` is the non-writing freshness probe; exit `2` means the projection would change. Publishing it is a pull request like any other change: on a clean `main`, `git switch -c data/recognition-<YYYY-MM-DD>`, run the importer, commit only `src/_data/recognition.json`, and land it as in *Landing changes*; the site updates when the merge's `deploy-aws` job succeeds. It is run by hand in a session (the agent team that once ran it was retired on 2026-11-09), and is stopped at S135: the frozen ledger has no later season, and honors from S136 on are shown on Elixir. This workflow does not broaden `OPERATOR.md` and must not add website publishing back to Elixir.
 
 ## LLM and JSON surfaces
 

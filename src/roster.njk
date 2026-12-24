@@ -36,7 +36,6 @@ extraScript: /roster.js
     </div>
     <div id="rosterBody" role="rowgroup">
       {%- for m in rows %}
-      {%- set honors = recognition | memberHonors(m.tag, 2) -%}
       <div class="pk-roster-row" role="row" id="member-{{ m.tag | memberSlug }}" data-clan-rank="{{ m.clan_rank }}" data-trophies="{{ m.trophies }}" data-wins="{{ m.cr_battle_wins }}" data-years="{{ m.cr_account_age_years }}" data-collection="{{ m.cr_collection_level }}" data-donations="{{ m.donations }}">
         <span class="pk-roster-rank" role="cell" data-roster-rank>{{ loop.index }}</span>
         <span class="pk-roster-player" role="cell">
@@ -51,13 +50,6 @@ extraScript: /roster.js
               <em class="pk-roster-player__role {{ m.role | roleClass }}">{{ m.role }}</em>
               {{ playerTagLink(m.tag, 'pk-roster-player__tag') }}
             </span>
-            {%- if honors.length %}
-            <span class="pk-roster-player__honors" aria-label="Recent season honors">
-              {%- for honor in honors %}
-              <a class="pk-honor pk-honor--{{ honor.key }}" href="/recognition/#season-{{ honor.seasonId }}">{{ honor.label }}</a>
-              {%- endfor %}
-            </span>
-            {%- endif %}
           </span>
         </span>
         <strong class="pk-roster-trophies" role="cell">{{ m.trophies | formatNumber }}</strong>

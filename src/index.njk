@@ -19,7 +19,6 @@ ogImageHeight: 1000
 {%- set avgTrophies = (clan.totalTrophies / memberCount) | round -%}
 {%- set elders = members | whereRole('Elder') | sortByDesc('years') -%}
 {%- set scatterPoints = members | homeScatter -%}
-{%- set latestRecognition = recognition.seasons[0] -%}
 
 <div class="pk-page">
 
@@ -112,30 +111,13 @@ ogImageHeight: 1000
     </div>
   </section>
 
-  <!-- latest completed season recognition -->
-  <section class="pk-home-recognition" aria-labelledby="home-recognition-title">
+  <!-- season standings live on Elixir -->
+  <section class="pk-home-recognition pk-home-recognition--pointer" aria-labelledby="home-recognition-title">
     <div class="pk-home-recognition__intro">
-      <span class="pk-eyebrow pk-eyebrow--gold">Season {{ latestRecognition.seasonId }} · final</span>
+      <span class="pk-eyebrow pk-eyebrow--gold">Season standings</span>
       <h2 id="home-recognition-title">The clan remembers who showed up.</h2>
-      <p>Recognition is earned from completed season data—not vibes, favorites, or a provisional leaderboard.</p>
-      <a href="/recognition/">See every honor and completed season →</a>
-    </div>
-    <div class="pk-home-recognition__honors">
-      <div>
-        <span>War Champ</span>
-        <strong>{{ latestRecognition.warChamp[0].name }}</strong>
-        <small>{{ latestRecognition.warChamp[0].metricValue | formatNumber }} points</small>
-      </div>
-      <div>
-        <span>Iron Kings</span>
-        <strong>{% for player in latestRecognition.ironKings %}{{ player.name }}{% if not loop.last %}, {% endif %}{% endfor %}</strong>
-        <small>Every deck, every battle day</small>
-      </div>
-      <div>
-        <span>Rookie MVP</span>
-        <strong>{{ latestRecognition.rookieMvp[0].name }}</strong>
-        <small>{{ latestRecognition.rookieMvp[0].metricValue | formatNumber }} points</small>
-      </div>
+      <p>Recognition is earned from completed season data—not vibes, favorites, or a provisional leaderboard. Standings and honors are on our clan page on Elixir.</p>
+      <a href="https://elixir.poapkings.com/clan/J2RGCRVG/standings">See the standings on Elixir →</a>
     </div>
   </section>
 

@@ -15,7 +15,7 @@ Visit [poapkings.com](https://poapkings.com).
 - **Data** — Interactive roster scatterplot and historical clan timeline.
 - **Members** — Discord/setup links, an Elixir account for the weekly clan email, and current recruiting copy.
 - **Elixir** — How the clan uses Elixir, the Clash Royale platform POAP KINGS built, with links out to elixir.poapkings.com. The old `/elixir-mcp/` page redirects here.
-- **Recognition** — Durable completed-season War Champ, Iron King, Rookie MVP, Donation Champ, and Pass Royale results.
+- **Recognition** — No longer a page here (2026-12-24): `/recognition/` redirects to the clan's standings on Elixir, https://elixir.poapkings.com/clan/J2RGCRVG/standings.
 - **Elixir Drop** — Marketing home for the clan's free Clash Royale elixir-cost trainer.
 - **FAQ** — Clan, war, rewards, Discord, and role guidance.
 - **Machine-readable surfaces** — `/llms.txt`, `/llms-full.txt`, and current `/data/*.json` exports.
@@ -72,7 +72,7 @@ Exit `0` means no changes; exit `2` means fresh data is available. Historical da
 
 ## Recognition data
 
-Completed-season recognition is imported separately from Elixir's durable awards ledger:
+Standings and honors are shown on Elixir, not this site, since 2026-12-24. The importer below still exists and writes the archived projection served at `/data/recognition.json`, which ends at Season 135:
 
 ```bash
 npm run update-recognition
@@ -96,7 +96,7 @@ Exit `0` means current; exit `2` means a completed season is ready to import.
 - `/members/setup/`
 - `/elixir/`
 - `/clans/`
-- `/recognition/`
+- `/recognition/` (redirect to Elixir)
 - `/elixir-drop/`
 - `/llms.txt`
 - `/llms-full.txt`
@@ -125,7 +125,7 @@ src/
   members.njk             Members hub
   setup.njk               Member setup guide
   elixir.njk              Elixir overview
-  recognition.njk          Completed-season recognition
+  recognition.njk          Redirect to the standings on Elixir
   elixir-drop.njk          Elixir Drop marketing page
   gamify.js               Motion effects and on-demand PixiJS star particles
   data.js                 Data explorer and timeline interactions
