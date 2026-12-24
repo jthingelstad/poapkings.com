@@ -61,6 +61,13 @@ test("directory URLs serve index.html; a bare path gets its slash; files pass", 
   assert.equal((await request("/llms.txt")).uri, "/llms.txt");
 });
 
+test("a bare path never redirects to another host", async () => {
+  // A browser reads a Location of "//example.com/x/" as another site.
+  assert.equal((await request("//example.com/x")).headers.location.value, "/example.com/x/");
+  assert.equal((await request("///example/x")).headers.location.value, "/example/x/");
+  assert.equal((await request("/\\example.com/x")).headers.location.value, "/example.com/x/");
+});
+
 test("every kind of file the build writes has its own type", () => {
   assert.match(contentTypeFor("sitemap.xml", '<?xml version="1.0"?>\n<urlset'), /^application\/xml/);
   assert.match(contentTypeFor("data/clan.json"), /^application\/json; charset=utf-8/);
