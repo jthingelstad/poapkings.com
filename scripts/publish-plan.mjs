@@ -39,10 +39,14 @@ export function contentTypeFor(key, head = '') {
 
 // Browsers keep a page five minutes; CloudFront keeps it a day, and every deploy clears CloudFront.
 // esbuild's chunks in /assets/js/ are named by their content hash, so browsers keep them a week.
-// Everything else is the page rule: CSS and JS carry ?v= (the bust filter) that CloudFront's cache key
-// ignores, and the data files change with every refresh.
+// The site's own CSS and JS at the root are always referenced with ?v= (the bust filter, held by
+// tests/aws-hosting.test.mjs), so a new version is a new URL to the browser and it keeps each a week too.
+// Images and fonts under /assets/ have stable names and change rarely: browsers keep them a day.
+// Everything else is the page rule: the data files change with every refresh.
 export function cacheControlFor(key) {
   if (key.startsWith('assets/js/')) return 'public, max-age=604800';
+  if (!key.includes('/') && /\.(css|js)$/.test(key)) return 'public, max-age=604800, s-maxage=86400';
+  if (key.startsWith('assets/')) return 'public, max-age=86400';
   return 'public, max-age=300, s-maxage=86400';
 }
 
