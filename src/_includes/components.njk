@@ -62,13 +62,13 @@
 {%- macro promoField(label, id, value, multiline = false) -%}
 <div class="pk-promo-field">
   <div class="pk-promo-field__head">
-    <h3 class="pk-promo-field__title">{{ label }}</h3>
-    <button class="pk-action pk-action--gold pk-action--compact promoCopy" type="button" data-copy-target="{{ id }}">COPY</button>
+    <h3 class="pk-promo-field__title" id="{{ id }}-label">{{ label }}</h3>
+    <button class="pk-action pk-action--gold pk-action--compact promoCopy" type="button" data-copy-target="{{ id }}" aria-describedby="{{ id }}-label">COPY</button>
   </div>
   {%- if multiline %}
-  <textarea class="pk-promo-field__control pk-promo-field__control--textarea" id="{{ id }}" readonly rows="6">{{ value }}</textarea>
+  <textarea class="pk-promo-field__control pk-promo-field__control--textarea" id="{{ id }}" aria-labelledby="{{ id }}-label" readonly rows="6">{{ value }}</textarea>
   {%- else %}
-  <input class="pk-promo-field__control" id="{{ id }}" readonly value="{{ value }}">
+  <input class="pk-promo-field__control" id="{{ id }}" aria-labelledby="{{ id }}-label" readonly value="{{ value }}">
   {%- endif %}
 </div>
 {%- endmacro -%}
