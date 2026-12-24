@@ -1,21 +1,20 @@
-{#- The one "Powered by Elixir" band, shared by the home and clans pages.
+{#- The one "Powered by Elixir" band on the home page.
     Elixir is for any player, so this links out to Elixir's own site rather
     than describing Elixir as POAP KINGS' private tool; /elixir/ is how our
-    clans use it. The including page sets `poweredEvent` (its Tinylytics
+    clan uses it. The including page sets `poweredEvent` (its Tinylytics
     event prefix). -#}
 {% from "components.njk" import actionLink %}
 <section class="pk-powered" aria-labelledby="powered-title">
   <img class="pk-powered__logo" src="/assets/elixir-logo.webp" alt="Elixir" width="512" height="512" loading="lazy">
   <div class="pk-powered__body">
     <span class="pk-eyebrow pk-eyebrow--gold">Powered by Elixir</span>
-    <h2 class="pk-powered__title" id="powered-title">We built the platform our clans run on.</h2>
+    <h2 class="pk-powered__title" id="powered-title">We built the platform our clan runs on.</h2>
     <p class="pk-powered__copy">Elixir is the missing social layer of Clash Royale: follow your friends and your clan, see how they play, and cheer them on. It started as POAP KINGS' clan bot. Now any player can join, free.</p>
     <ul class="pk-powered__products">
       {%- set elixirProducts = [
         { key: 'elixir', name: 'Elixir', blurb: 'Follow friends, see how they play, cheer them on', href: 'https://elixir.poapkings.com/' },
         { key: 'clan', name: 'Clan', blurb: 'Standing, Elder and leader actions, by your clan\'s own rules', href: 'https://elixir.poapkings.com/clan' },
-        { key: 'drop', name: 'Elixir Drop', blurb: 'The free card-cost trainer', href: 'https://drop.poapkings.com/' },
-        { key: 'discord', name: 'Discord agent', blurb: 'An experiment: the agent in our Discord', href: 'https://github.com/jthingelstad/elixir-mcp-discord' }
+        { key: 'drop', name: 'Elixir Drop', blurb: 'The free card-cost trainer', href: 'https://drop.poapkings.com/' }
       ] -%}
       {%- for p in elixirProducts %}
       <li><a class="pk-powered__product" href="{{ p.href }}" target="_blank" rel="noreferrer" data-tinylytics-event="{{ poweredEvent }}.elixir-{{ p.key }}"><strong>{{ p.name }}</strong><span>{{ p.blurb }}</span></a></li>
@@ -23,7 +22,7 @@
     </ul>
     <div class="pk-powered__actions">
       {{ actionLink('https://elixir.poapkings.com/', 'Visit Elixir ↗', 'gold', poweredEvent + '.elixir-visit', true) }}
-      {{ actionLink('/elixir/', 'How our clans use it →', 'outline', poweredEvent + '.elixir-learn') }}
+      {{ actionLink('/elixir/', 'How our clan uses it →', 'outline', poweredEvent + '.elixir-learn') }}
     </div>
   </div>
 </section>

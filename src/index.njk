@@ -203,22 +203,6 @@ ogImageHeight: 1000
     </ol>
   </section>
 
-  <!-- our clans -->
-  <section class="pk-section pk-section--spacious">
-    {{ sectionHeading('The POAP KINGS network', 'Our clans', actionLink('/clans/', 'Meet all three →', 'outline', 'home.clans')) }}
-    <div class="pk-grid-3 pk-clan-cards">
-      {%- for c in ourClans.clans %}
-      <a class="pk-clan-card{% if c.home %} pk-clan-card--home{% endif %}" href="/clans/#{{ c.key }}" data-tinylytics-event="home.clan-{{ c.key }}">
-        <img class="pk-clan-card__logo" src="{{ c.logo }}" alt="" width="512" height="512" loading="lazy">
-        <span class="pk-clan-card__kind">{{ c.kind }}</span>
-        <h3 class="pk-clan-card__name">{{ c.name }}</h3>
-        <p class="pk-clan-card__motto">{{ c.motto }}</p>
-        <span class="pk-clan-card__tag pk-mono-gold">#{{ c.tag }}</span>
-      </a>
-      {%- endfor %}
-    </div>
-  </section>
-
   <!-- powered by Elixir -->
   <div class="pk-section pk-section--spacious">
     {%- set poweredEvent = 'home' %}
