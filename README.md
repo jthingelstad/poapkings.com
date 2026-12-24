@@ -96,6 +96,7 @@ Exit `0` means current; exit `2` means a completed season is ready to import.
 - `/members/`
 - `/members/setup/`
 - `/elixir/`
+- `/clans/`
 - `/recognition/`
 - `/elixir-drop/`
 - `/llms.txt`
@@ -130,7 +131,7 @@ src/
   gamify.js               Motion effects and on-demand PixiJS star particles
   data.js                 Data explorer and timeline interactions
   roster.js               Roster sorting
-  members-promo.js        Member email and copy tools
+  members-promo.js        Copy buttons for the recruiting pitch
   styles.css              Site styles
 eleventy.config.js        Eleventy configuration, filters, and client bundling
 scripts/                  Clash Royale updater and data-store tooling
@@ -146,7 +147,7 @@ data/clash-royale.sqlite  Build-time data store
 - Tinylytics for privacy-focused analytics ([public stats](https://tinylytics.app/public/NnbTPjJ2AWXF8GZDuy54))
 - GitHub Actions and S3 + CloudFront (`infra/`)
 
-`main` takes only pull requests. Every pull request runs the `validate` check (install, build, workflow lint); a merge to `main` runs it again and then deploys `_site/` to S3 + CloudFront. [`AGENTS.md`](AGENTS.md) has the landing steps.
+`main` takes only pull requests. Every pull request runs the `validate` check (install, advisory audit, build, `npm test`, workflow lint); a merge to `main` runs it again and then deploys `_site/` to S3 + CloudFront. [`AGENTS.md`](AGENTS.md) has the landing steps.
 
 ## Supercell disclaimer
 
