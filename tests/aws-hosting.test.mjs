@@ -71,11 +71,16 @@ test("every kind of file the build writes has its own type", () => {
   assert.equal(contentTypeFor("assets/photo.JPG"), "image/jpeg");
 });
 
-test("hashed chunks keep a week in browsers; everything else is cleared by each deploy", () => {
+test("hashed chunks and busted CSS and JS keep a week in browsers, images and fonts a day, pages and data five minutes", () => {
   assert.equal(cacheControlFor("assets/js/browserAll-ABC123.js"), "public, max-age=604800");
+  assert.equal(cacheControlFor("gamify.js"), "public, max-age=604800, s-maxage=86400");
+  assert.equal(cacheControlFor("styles.css"), "public, max-age=604800, s-maxage=86400");
+  assert.equal(cacheControlFor("assets/poapkings.png"), "public, max-age=86400");
+  assert.equal(cacheControlFor("assets/Clash_Bold.otf"), "public, max-age=86400");
   assert.equal(cacheControlFor("index.html"), "public, max-age=300, s-maxage=86400");
   assert.equal(cacheControlFor("data/roster.json"), "public, max-age=300, s-maxage=86400");
-  assert.equal(cacheControlFor("gamify.js"), "public, max-age=300, s-maxage=86400");
+  assert.equal(cacheControlFor("data/index.html"), "public, max-age=300, s-maxage=86400");
+  assert.equal(cacheControlFor("sitemap.xml"), "public, max-age=300, s-maxage=86400");
 });
 
 test("the distribution answers both names, and the certificate covers both", () => {
@@ -113,6 +118,19 @@ test("the build: every file is typed, and the redirect map is its meta-refresh p
     const url = `/${file.key.replace(/index\.html$/, "")}`;
     assert.equal(refresh, url in redirects, `${url}: a meta-refresh page and a redirect map entry go together`);
   }
+});
+
+test("the build: pages load the site's own CSS and JS only by a ?v= address, since browsers keep those files a week", { skip: !existsSync("_site/index.html") && "no build" }, () => {
+  const pages = publishPlan("_site").filter((file) => file.key.endsWith(".html"));
+  let seen = 0;
+  for (const page of pages) {
+    const html = readFileSync(page.path, "utf8");
+    for (const [, url] of html.matchAll(/<(?:script|link)\b[^>]*?\b(?:src|href)="(\/[^"/]+\.(?:css|js)[^"]*)"/g)) {
+      seen += 1;
+      assert.match(url, /\?v=[0-9a-f]{8}$/, `${page.key} loads ${url} without the bust filter`);
+    }
+  }
+  assert.ok(seen > pages.length, "the check found the pages' stylesheet and script tags");
 });
 
 test("the build: every sitemap URL carries a W3C datetime lastmod, none of them the build's own clock", { skip: !existsSync("_site/index.html") && "no build" }, () => {

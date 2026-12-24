@@ -5,7 +5,7 @@ title: Roster | POAP KINGS | A Clash Royale Clan with Proof
 description: "POAP KINGS roster — current clan members, roles, trophies, career wins, years played, and collection score. Sort by any column."
 navActive: roster
 supercellDisclaimer: true
-extraScripts: '<script src="/roster.js" defer></script>'
+extraScript: /roster.js
 ---
 {% from "components.njk" import pageIntro, playerTagLink %}
 {%- set rows = roster.members | sortByRank -%}
