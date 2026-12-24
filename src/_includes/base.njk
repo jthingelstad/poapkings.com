@@ -71,7 +71,7 @@
   <header class="site-head">
     <nav class="site-head__nav" aria-label="Primary">
       <a class="site-head__brand" href="/" aria-label="POAP KINGS home">
-        <img class="site-head__crest" src="/assets/poapkings.png" alt="" />
+        <img class="site-head__crest" src="/assets/poapkings-crest.webp" alt="" width="38" height="38" />
         <span class="site-head__wordmark">POAP KINGS</span>
       </a>
       <div class="site-head__links pk-nav-links">
@@ -109,7 +109,7 @@
 
   <footer class="site-foot">
     <div class="wrap site-foot__row">
-      <img class="site-foot__crest" src="/assets/poapkings.png" alt="" />
+      <img class="site-foot__crest" src="/assets/poapkings-crest.webp" alt="" width="30" height="30" loading="lazy" />
       <span class="site-foot__brand">POAP KINGS</span>
       <span class="site-foot__tag">{{ site.tagline }} · #{{ site.clanTag }}</span>
       <span class="site-foot__links">
@@ -192,6 +192,8 @@
 
   <script type="module" src="{{ '/gamify.js' | bust }}"></script>
   <script defer src="https://tinylytics.app/js/script.js" data-site="{{ site.tinylyticsId }}"></script>
-  {{ extraScripts | safe }}
+  {%- if extraScript %}
+  <script src="{{ extraScript | bust }}" defer></script>
+  {%- endif %}
 </body>
 </html>
