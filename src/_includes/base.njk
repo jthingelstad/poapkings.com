@@ -68,6 +68,7 @@
     { url: "/clans/", key: "clans", label: "Clans" },
     { url: "/faq/", key: "faq", label: "FAQ" }
   ] -%}
+  <a class="pk-skip-link" href="#{{ mainId or 'main' }}">Skip to content</a>
   <header class="site-head">
     <nav class="site-head__nav" aria-label="Primary">
       <a class="site-head__brand" href="/" aria-label="POAP KINGS home">
@@ -103,7 +104,7 @@
     </div>
   </header>
 
-  <main{% if mainId %} id="{{ mainId }}"{% endif %} class="pageMain">
+  <main id="{{ mainId or 'main' }}" class="pageMain" tabindex="-1">
     {{ content | safe }}
   </main>
 

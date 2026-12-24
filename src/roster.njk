@@ -30,16 +30,16 @@ extraScript: /roster.js
     <span class="pk-roster-toolbar__status">↻ Updated {{ roster.updated | formatUpdated }} · showing all {{ memberCount }}</span>
   </div>
 
-  <div class="pk-roster-table">
-    <div class="pk-roster-head">
-      <span>#</span><span>Player</span><span class="pk-roster-cell--right">Trophies</span><span class="pk-col-opt pk-roster-cell--right">Career Wins</span><span class="pk-col-opt pk-roster-cell--right">Years</span><span class="pk-col-opt pk-roster-cell--right">Collection</span>
+  <div class="pk-roster-table" role="table" aria-label="Clan roster">
+    <div class="pk-roster-head" role="row">
+      <span role="columnheader" aria-label="Position">#</span><span role="columnheader">Player</span><span role="columnheader" class="pk-roster-cell--right">Trophies</span><span role="columnheader" class="pk-col-opt pk-roster-cell--right">Career Wins</span><span role="columnheader" class="pk-col-opt pk-roster-cell--right">Years</span><span role="columnheader" class="pk-col-opt pk-roster-cell--right">Collection</span>
     </div>
-    <div id="rosterBody">
+    <div id="rosterBody" role="rowgroup">
       {%- for m in rows %}
       {%- set honors = recognition | memberHonors(m.tag, 2) -%}
-      <div class="pk-roster-row" id="member-{{ m.tag | memberSlug }}" data-clan-rank="{{ m.clan_rank }}" data-trophies="{{ m.trophies }}" data-wins="{{ m.cr_battle_wins }}" data-years="{{ m.cr_account_age_years }}" data-collection="{{ m.cr_collection_level }}" data-donations="{{ m.donations }}">
-        <span class="pk-roster-rank" data-roster-rank>{{ loop.index }}</span>
-        <span class="pk-roster-player">
+      <div class="pk-roster-row" role="row" id="member-{{ m.tag | memberSlug }}" data-clan-rank="{{ m.clan_rank }}" data-trophies="{{ m.trophies }}" data-wins="{{ m.cr_battle_wins }}" data-years="{{ m.cr_account_age_years }}" data-collection="{{ m.cr_collection_level }}" data-donations="{{ m.donations }}">
+        <span class="pk-roster-rank" role="cell" data-roster-rank>{{ loop.index }}</span>
+        <span class="pk-roster-player" role="cell">
           {%- if m.favorite_card and m.favorite_card.image_url %}
           <span class="pk-roster-player__favorite" role="img" aria-label="Favorite card: {{ m.favorite_card.name }}" title="Favorite card: {{ m.favorite_card.name }}">
             <img src="{{ m.favorite_card.image_url }}" alt="" width="285" height="420" loading="lazy" decoding="async">
@@ -60,10 +60,10 @@ extraScript: /roster.js
             {%- endif %}
           </span>
         </span>
-        <strong class="pk-roster-trophies">{{ m.trophies | formatNumber }}</strong>
-        <span class="pk-col-opt pk-roster-value">{{ m.cr_battle_wins | formatNumber }}</span>
-        <span class="pk-col-opt pk-roster-value">{{ m.cr_account_age_years }}y</span>
-        <span class="pk-col-opt pk-roster-value">{{ m.cr_collection_level | formatNumber }}</span>
+        <strong class="pk-roster-trophies" role="cell">{{ m.trophies | formatNumber }}</strong>
+        <span class="pk-col-opt pk-roster-value" role="cell">{{ m.cr_battle_wins | formatNumber }}</span>
+        <span class="pk-col-opt pk-roster-value" role="cell">{{ m.cr_account_age_years }}y</span>
+        <span class="pk-col-opt pk-roster-value" role="cell">{{ m.cr_collection_level | formatNumber }}</span>
       </div>
       {%- endfor %}
     </div>

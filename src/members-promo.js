@@ -7,5 +7,9 @@ document.addEventListener("click", function (e) {
   navigator.clipboard.writeText(target.value.trim()).then(function () {
     btn.textContent = "COPIED ✓";
     setTimeout(function () { btn.textContent = "COPY"; }, 1500);
+  }).catch(function () {
+    // The browser refused the clipboard: select the text so it can be copied by hand.
+    target.focus();
+    target.select();
   });
 });

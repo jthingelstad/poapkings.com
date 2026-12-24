@@ -972,6 +972,9 @@ a:hover{ color:#f5c84c }
 .site-head__brand{
   display:flex; align-items:center; gap:11px; color:#f7f4ff;
 }
+.pk-skip-link{ position:absolute; left:12px; top:-60px; z-index:1000; padding:10px 16px; border-radius:10px; background:#f5c84c; color:#070610; font-weight:800; text-decoration:none }
+.pk-skip-link:focus{ top:12px; outline:2px solid #fff; outline-offset:2px }
+.pageMain:focus{ outline:none }
 .site-head__crest{ width:38px; height:38px; object-fit:contain; filter:drop-shadow(0 4px 10px rgba(0,0,0,.5)) }
 .site-head__wordmark{ font-family:'Clash', system-ui, sans-serif; font-size:15px; letter-spacing:.02em; line-height:1 }
 .site-head__links{ display:flex; gap:2px; margin-left:8px }
@@ -1071,7 +1074,7 @@ a:hover{ color:#f5c84c }
 .site-foot__links a{ color:#c8c1e6 }
 .site-foot__links a:hover{ color:#f5c84c }
 .site-foot__hits{ color:#8a83a6 }
-.site-foot__legal{ padding:0 24px 24px; color:#6f6890; font-size:.7rem; line-height:1.5 }
+.site-foot__legal{ padding:0 24px 24px; color:#9a93b8; font-size:.7rem; line-height:1.5 }
 
 /* ── Interactive pills / chips (roster sort, explorer controls) ── */
 .pk-pill{
