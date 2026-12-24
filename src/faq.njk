@@ -22,7 +22,7 @@ supercellDisclaimer: true
   { q: 'Why the name POAP KINGS?', a: 'The clan began by publishing POAP digital collectibles for seasons and milestones. The POAP company and product have since ceased operating, so new collectibles can no longer be published. We kept the name and what it came to mean inside the clan: "Proof of Arena Push" — the grind is real, so show the receipts.' }
 ] -%}
 {%- set faqJoining = [
-  { q: 'How do I join?', a: "We're currently invite only. Search POAP KINGS or use tag #J2RGCRVG in Clash Royale. Minimum 7,000 trophies. Apply in-game and leadership will review it." },
+  { q: 'How do I join?', a: "The clan's status is " + clan.clanStatus + ". Search POAP KINGS or use tag #" + site.clanTag + " in Clash Royale. Minimum " + (clan.minTrophies | formatNumber) + " trophies. Apply in-game and leadership will review it." },
   { q: 'What are the clan rules?', a: 'Be active (don\'t ghost a whole season without a heads-up), be generous (donate when you can), be decent (no toxicity or drama), and take part in wars when you can. Real life comes first — just communicate.' },
   { q: 'Can I have an alt account in the clan?', a: 'Yes — one alt per player, as long as you proactively tell leadership which account is your alt. Hidden alts can get both accounts kicked, and if the clan is near capacity, alts may be removed even when active.' }
 ] -%}
@@ -67,7 +67,7 @@ supercellDisclaimer: true
   <div class="pk-faq-summary">
     <h2 class="pk-faq-summary__title">TL;DR</h2>
     <ul class="pk-faq-summary__list">
-      <li>Invite Only clan, 7,000 trophy minimum.</li>
+      <li>{{ clan.clanStatus }} clan, {{ clan.minTrophies | formatNumber }} trophy minimum.</li>
       <li>Be active, donate, don't be a jerk.</li>
       <li>Wars encouraged, not required.</li>
       <li>One disclosed alt account allowed per player.</li>
