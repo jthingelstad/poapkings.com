@@ -14,8 +14,7 @@ Visit [poapkings.com](https://poapkings.com).
 - **Roster** — Sortable current roster with roles, player tags linked to RoyaleAPI, trophies, career wins, years played, and collection score.
 - **Data** — Interactive roster scatterplot and historical clan timeline.
 - **Members** — Discord/setup links, an Elixir account for the weekly clan email, and current recruiting copy.
-- **Our clans** — The POAP KINGS network: POAP KINGS, Ship It! and Elixir Kings, sharing one Discord.
-- **Elixir** — How the clans use Elixir, the Clash Royale platform POAP KINGS built, with links out to elixir.poapkings.com. The old `/elixir-mcp/` page redirects here.
+- **Elixir** — How the clan uses Elixir, the Clash Royale platform POAP KINGS built, with links out to elixir.poapkings.com. The old `/elixir-mcp/` page redirects here.
 - **Recognition** — Durable completed-season War Champ, Iron King, Rookie MVP, Donation Champ, and Pass Royale results.
 - **Elixir Drop** — Marketing home for the clan's free Clash Royale elixir-cost trainer.
 - **FAQ** — Clan, war, rewards, Discord, and role guidance.
@@ -50,13 +49,13 @@ Refresh the roster and generated data locally with:
 npm run update-roster
 ```
 
-It reads the official Clash Royale API: the home clan, each member's profile, the river race log, and the two sister clans. The key, `CR_API_KEY`, is IP-restricted to Otto's host and comes from the shell, then this checkout's `.env`, then `../drop.poapkings.com/.env`, so the updater runs on that host and never in GitHub Actions or the browser. Never commit or print it.
+It reads the official Clash Royale API: the home clan, each member's profile, and the river race log. There are no sister clans (shut down by 2026-12-24); the updater still reads any other clan listed in `src/_data/ourClans.json`, which now lists only POAP KINGS. The key, `CR_API_KEY`, is IP-restricted to Otto's host and comes from the shell, then this checkout's `.env`, then `../drop.poapkings.com/.env`, so the updater runs on that host and never in GitHub Actions or the browser. Never commit or print it.
 
 Updater-owned artifacts:
 
 - `src/_data/clan.json` — Current clan facts.
 - `src/_data/roster.json` — Current members and profile facts.
-- `src/_data/clanNetwork.json` — The sister clans' live facts for `/clans/`.
+- `src/_data/clanNetwork.json` — Facts for any other clan in `ourClans.json`. Empty: there are no sister clans.
 - `src/_data/clanInsights.json` — Aggregate roster metrics.
 - `src/_data/clanTrends.json` — Daily historical series.
 - `src/_data/rosterExplorer.json` — Current visualization rows.

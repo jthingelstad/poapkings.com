@@ -8,7 +8,7 @@ ogImageAlt: Elixir mascot
 mainId: top
 supercellDisclaimer: true
 ---
-{#- How our clans use Elixir. Elixir is for any player and its own site does
+{#- How our clan uses Elixir. Elixir is for any player and its own site does
     the explaining, so this page says what members get and links out. Every
     claim here follows Elixir's own docs and What's new; when Elixir changes
     what it does, change this page. -#}
@@ -21,7 +21,7 @@ supercellDisclaimer: true
     <div>
       <span class="pk-eyebrow pk-eyebrow--gold">Powered by Elixir</span>
       <h1 class="pk-elixir-banner__title">Elixir</h1>
-      <p class="pk-elixir-banner__copy">Elixir is the missing social layer of Clash Royale, and POAP KINGS built it. Follow your friends and your clan, see how they play, and cheer them on. It is free for any player, and <a href="/clans/">our clans</a> run on it.</p>
+      <p class="pk-elixir-banner__copy">Elixir is the missing social layer of Clash Royale, and POAP KINGS built it. Follow your friends and your clan, see how they play, and cheer them on. It is free for any player, and our clan runs on it.</p>
       <div class="pk-drop-actions">
         {{ actionLink('https://elixir.poapkings.com/', 'Visit Elixir ↗', 'gold', 'elixir.visit', true) }}
         {{ actionLink('https://elixir.poapkings.com/signin?signup', 'Create an account', 'outline', 'elixir.request', true) }}
@@ -30,7 +30,7 @@ supercellDisclaimer: true
   </section>
 
   <section class="pk-section">
-    {{ sectionHeading('In our clans', 'What Elixir does for members') }}
+    {{ sectionHeading('In our clan', 'What Elixir does for members') }}
     <div class="pk-grid-3 pk-elixir-jobs">
       {%- set elixirJobs = [
         { num: '01', title: 'Follow your clanmates', body: 'Add your player and Elixir suggests people you know: clanmates, 2v2 teammates and anyone you played a friendly battle with. Nobody is followed until you say so.' },
@@ -55,8 +55,7 @@ supercellDisclaimer: true
         { label: 'Getting started', value: 'Quickstart', href: 'https://elixir.poapkings.com/docs/quickstart', key: 'quickstart' },
         { label: 'Your friends', value: 'Follow a friend', href: 'https://elixir.poapkings.com/docs/follow-a-friend', key: 'follow' },
         { label: 'For clan leaders', value: 'Clan', href: 'https://elixir.poapkings.com/clan', key: 'clan' },
-        { label: 'For your own AI', value: 'Connect an agent', href: 'https://elixir.poapkings.com/docs/connect-a-client', key: 'agent' },
-        { label: 'An experiment', value: 'The Discord agent', href: 'https://github.com/jthingelstad/elixir-mcp-discord', key: 'discord' }
+        { label: 'For your own AI', value: 'Connect an agent', href: 'https://elixir.poapkings.com/docs/connect-a-client', key: 'agent' }
       ] -%}
       {%- for l in elixirLinks %}
       <a class="pk-tech-fact pk-tech-fact--link" href="{{ l.href }}" target="_blank" rel="noreferrer" data-tinylytics-event="elixir.link-{{ l.key }}">
@@ -66,14 +65,6 @@ supercellDisclaimer: true
       {%- endfor %}
     </div>
   </section>
-
-  <a class="pk-elixir-game" href="/clans/">
-    <div>
-      <h3 class="pk-elixir-game__title">Meet the clans it runs</h3>
-      <p class="pk-elixir-game__copy">POAP KINGS, Ship It! and Elixir Kings: three clans, one Discord.</p>
-    </div>
-    <span class="pk-elixir-game__cta">Our clans →</span>
-  </a>
 
   <a class="pk-elixir-game" href="/elixir-drop/">
     <div>

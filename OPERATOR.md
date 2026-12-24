@@ -83,7 +83,7 @@ Validate all of these conditions:
 - Every generated JSON file parses successfully.
 - `src/_data/site.json` still names `J2RGCRVG`, the updater reports `#J2RGCRVG`, and the member count is between 1 and 50.
 - The roster count matches the clan member count and player tags are unique. The updater reports `Fetched player profiles: N/M.`; it fails rather than publish a roster with a profile it could not read, so N must equal M and the member count.
-- The river race log fetch returned weeks, both sister clans were read, and existing historical exports were not unexpectedly emptied or truncated.
+- The river race log fetch returned weeks, the report says `Read 0 sister clans` (there are none since 2026-12-24), and existing historical exports were not unexpectedly emptied or truncated.
 - Current and historical metrics are internally consistent and do not show an unexplained mass disappearance, zeroing, or schema collapse.
 - `PRAGMA quick_check` on `data/clash-royale.sqlite` returns `ok`.
 

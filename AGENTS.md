@@ -20,7 +20,7 @@ Static multi-page site for the POAP KINGS Clash Royale clan, built with Eleventy
 - `src/setup.njk` → `/members/setup/`
 - `src/elixir.njk` → `/elixir/`
 - `src/elixir-mcp.njk` → `/elixir-mcp/`, a redirect to `/elixir/` so old links land
-- `src/clans.njk` → `/clans/`
+- `src/clans.njk` → `/clans/`, a redirect to `/` (the three-clan page was retired with the sister clans, 2026-12-24)
 - `src/elixir-drop.njk` → `/elixir-drop/`
 - `src/elixir-drop-free-pass.njk` → `/elixir-drop/free-pass/`, a redirect to `/elixir-drop/`; the Drop Free Pass Challenge was dropped on 2026-11-02
 - `src/recognition.njk` → `/recognition/`
@@ -41,8 +41,8 @@ The former `/wars/` and `/vault/` pages are retired. Do not add them to navigati
 - `src/_data/rosterExplorer.json` — Visualization-ready current roster rows.
 - `src/_data/recognition.json` — Privacy-safe completed-season honors imported read-only from elixir-bot's frozen database (paused at S135).
 - `src/_data/warHistory.json` — Retained updater-owned river-race history.
-- `src/_data/clanNetwork.json` — Updater-owned live facts (members, min trophies, war trophies, status) for the sister clans, keyed by tag, read by `/clans/`.
-- `src/_data/ourClans.json` — Hand-maintained identity of the three clans in the POAP KINGS network (name, tag, logo, kind, motto, pitch), read by `/clans/`, the home page and the LLM surfaces. Not updater-owned. The mottos and pitches follow each clan's in-game description; the sister clans' live numbers come from the updater-owned `clanNetwork.json`, so do not type any in.
+- `src/_data/clanNetwork.json` — Updater-owned facts for any other clan listed in `ourClans.json`, keyed by tag. Empty since the sister clans shut down (2026-12-24); no page reads it.
+- `src/_data/ourClans.json` — Hand-maintained identity of POAP KINGS (name, tag, logo, kind, motto, pitch). It lists one clan: the sister clans Ship It! and Elixir Kings shut down (Jamie, 2026-12-24). The updater reads every other clan listed here, so the list stays the source of what it fetches. Not updater-owned.
 - `src/_data/testimonials.json` — Hand-maintained member quotes for the home page carousel and the LLM surfaces. Not updater-owned.
 - `src/_data/clanState.js` — Derived clan capacity facts (`isFull`, `openSlots`, `maxMembers`, `memberCount`). The single source of truth for whether the clan is full; templates must not recompute it.
 - `src/styles.css` — Current site design system and page styles.
@@ -132,7 +132,7 @@ Run locally:
 npm run update-roster
 ```
 
-The updater reads the official Clash Royale API directly (`https://api.clashroyale.com/v1`; shapes and semantics in `cr-agent-api-docs`): `/clans/{tag}` for the home clan and the two sister clans in `ourClans.json`, `/players/{tag}` for each member's profile, and `/clans/{tag}/riverracelog` for closed war weeks. Nothing in the site's data path calls Elixir (since 2026-11-13; Elixir's `/api/v1` integration-key reads were retired). `CR_API_KEY` comes from the shell, then this checkout's `.env`, then `../drop.poapkings.com/.env` (the host's key that Drop's `refresh-cards.mjs` uses); it is IP-restricted to Otto, so only a host-run updater calls Supercell, never CI or the browser. It updates only when generated data changes, and owns:
+The updater reads the official Clash Royale API directly (`https://api.clashroyale.com/v1`; shapes and semantics in `cr-agent-api-docs`): `/clans/{tag}` for the home clan (and any other clan in `ourClans.json`; there is none since 2026-12-24), `/players/{tag}` for each member's profile, and `/clans/{tag}/riverracelog` for closed war weeks. Nothing in the site's data path calls Elixir (since 2026-11-13; Elixir's `/api/v1` integration-key reads were retired). `CR_API_KEY` comes from the shell, then this checkout's `.env`, then `../drop.poapkings.com/.env` (the host's key that Drop's `refresh-cards.mjs` uses); it is IP-restricted to Otto, so only a host-run updater calls Supercell, never CI or the browser. It updates only when generated data changes, and owns:
 
 - `src/_data/clan.json`
 - `src/_data/roster.json`

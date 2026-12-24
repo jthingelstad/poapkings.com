@@ -19,8 +19,7 @@ Canonical data lives in build-time JSON at `/data/*.json` and a full-content mar
 - [Roster]({{ site.url | safe }}/roster/): live member table with roles, trophies, career wins, years played, and collection score, sortable by any column
 - [Data]({{ site.url | safe }}/data/): interactive roster explorer (plot the roster on any two metrics) and a clan timeline over the whole tracked history
 - [Recognition]({{ site.url | safe }}/recognition/): completed War Champ, Iron King, Rookie MVP, Donation Champ, and clan-funded Pass Royale results
-- [Our clans]({{ site.url | safe }}/clans/): the POAP KINGS network — POAP KINGS, Ship It! and Elixir Kings, sharing one Discord and running on Elixir
-- [Elixir]({{ site.url | safe }}/elixir/): how the clans use Elixir, the missing social layer of Clash Royale, built by POAP KINGS — follow your friends and your clan, see how they play, and cheer them on; its own site is https://elixir.poapkings.com/
+- [Elixir]({{ site.url | safe }}/elixir/): how the clan uses Elixir, the missing social layer of Clash Royale, built by POAP KINGS — follow your friends and your clan, see how they play, and cheer them on; its own site is https://elixir.poapkings.com/
 - [Elixir Drop]({{ site.url | safe }}/elixir-drop/): the free browser game for learning Clash Royale card elixir costs through six fast, replayable modes
 - [Elixir Drop game modes](https://drop.poapkings.com/games/): how Practice, Surge, Higher / Lower, Trade, Survival, and Rain work
 - [Learn elixir costs](https://drop.poapkings.com/learn-elixir-costs/): recall, recognition, elixir trades, and a simple training routine
@@ -29,9 +28,6 @@ Canonical data lives in build-time JSON at `/data/*.json` and a full-content mar
 - [Setup guide]({{ site.url | safe }}/members/setup/): how to connect with leadership, join Discord, and register for the roster
 - [FAQ]({{ site.url | safe }}/faq/): clan, Clan Wars, recognition, Free Pass Royale, Discord, and role questions
 
-## Our clans
-{% for c in ourClans.clans %}- {{ c.name | safe }} (#{{ c.tag | safe }}): {{ c.kind | safe }}. {{ c.motto | safe }} {{ c.pitch | safe }} [RoyaleAPI](https://royaleapi.com/clan/{{ c.tag | safe }})
-{% endfor %}
 ## Machine-readable data
 - [Full content bundle (markdown)]({{ site.url | safe }}/llms-full.txt): everything an LLM needs in one fetch
 - [Clan stats JSON]({{ site.url | safe }}/data/clan.json): member count, clan score, war trophies, donations/week
