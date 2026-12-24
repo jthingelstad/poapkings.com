@@ -1531,6 +1531,7 @@ a:hover{ color:#f5c84c }
   background:radial-gradient(circle at 92% 0%,rgba(245,200,76,.1),transparent 42%),linear-gradient(145deg,rgba(59,29,122,.38),rgba(11,9,32,.82));
   box-shadow:0 18px 60px rgba(0,0,0,.38);
 }
+.pk-home-recognition--pointer{ grid-template-columns:1fr }
 .pk-home-recognition__intro h2{ font-family:'Clash',system-ui,sans-serif; font-size:clamp(1.45rem,3vw,2.05rem); line-height:1.12; margin:10px 0 8px }
 .pk-home-recognition__intro p{ color:#c8c1e6; line-height:1.55; margin:0; max-width:34em }
 .pk-home-recognition__intro a{ display:inline-flex; margin-top:16px; color:#f5c84c; font-family:'Clash',system-ui,sans-serif; font-size:.86rem }

@@ -49,7 +49,7 @@ Unedited quotes from current clan members, published in the testimonial carousel
 
 ## Season Recognition
 
-[Season Recognition]({{ site.url | safe }}/recognition/) records durable results from completed Clan Wars seasons. Live races remain provisional until a season closes.
+Season standings and honors are on [the POAP KINGS clan page on Elixir](https://elixir.poapkings.com/clan/J2RGCRVG/standings). Live races remain provisional until a season closes.
 
 - **War Champ:** season points podium; only rank 1 holds the title. Equal points are ordered by season donations.
 - **Iron King:** unranked participation honor for using every available deck on every finalized battle day. Any number of members can earn it.
@@ -57,16 +57,6 @@ Unedited quotes from current clan members, published in the testimonial carousel
 - **Donation Champ:** season donation podium.
 - **Pass Royale recipient:** clan-funded in-game gift for the highest-ranked eligible player. This reward may rotate away from War Champ; the title never moves.
 
-{% for season in recognition.seasons -%}
-### Season {{ season.seasonId }} — ended {{ season.endedAt | formatDate | safe }}
-
-- **War Champ podium:** {% for player in season.warChamp %}#{{ player.rank }} {{ player.name | safe }} ({{ player.metricValue | formatNumber | safe }} points){% if not loop.last %}; {% endif %}{% endfor %}
-- **Iron Kings:** {% for player in season.ironKings %}{{ player.name | safe }}{% if not loop.last %}, {% endif %}{% else %}None recorded{% endfor %}
-- **Rookie MVP podium:** {% for player in season.rookieMvp %}#{{ player.rank }} {{ player.name | safe }} ({{ player.metricValue | formatNumber | safe }} points){% if not loop.last %}; {% endif %}{% else %}None recorded{% endfor %}
-- **Donation Champ podium:** {% for player in season.donationChamp %}#{{ player.rank }} {{ player.name | safe }} ({{ player.metricValue | formatNumber | safe }} donations){% if not loop.last %}; {% endif %}{% else %}None recorded{% endfor %}
-- **Pass Royale recipient:** {{ season.freePass.name | safe }}
-
-{% endfor -%}
 ---
 
 ## Elixir
