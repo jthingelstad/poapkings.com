@@ -1,14 +1,14 @@
 {
   "clan": {
-    "clanScore": 130587,
+    "clanScore": 131081,
     "clanWarTrophies": 1700,
-    "donationsPerWeek": 6076,
-    "memberCount": 42,
+    "donationsPerWeek": 0,
+    "memberCount": 43,
     "name": "POAP KINGS",
-    "openSlots": 8,
+    "openSlots": 7,
     "tag": null
   },
-  "generatedAt": "2026-12-27T00:15:01Z",
+  "generatedAt": "2026-12-28T00:15:01Z",
   "headlineStats": [
     {
       "detail": "22 members are at 14k+",
@@ -17,44 +17,44 @@
       "value": 30
     },
     {
-      "detail": "6 average years played",
+      "detail": "5 average years played",
       "key": "veterans",
       "label": "6+ Year Accounts",
       "value": 16
     },
     {
-      "detail": "204.1K total wins across roster",
+      "detail": "205.2K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 4860
+      "value": 4773
     },
     {
-      "detail": "40 members at 1k+",
+      "detail": "42 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1736.5
+      "value": 1743.5
     }
   ],
-  "latestSnapshotDate": "2026-12-26",
+  "latestSnapshotDate": "2026-12-27",
   "leaders": {
     "collection": [
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 2285
+        "value": 2290
       },
       {
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 2254
+        "value": 2275
       },
       {
         "name": "Kurd Paraw",
         "role": "Member",
         "tag": "#2G09Q20QC",
-        "value": 2228
+        "value": 2247
       },
       {
         "name": "dez42",
@@ -66,7 +66,13 @@
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 2158
+        "value": 2192
+      },
+      {
+        "name": "OllieTurtle",
+        "role": "Elder",
+        "tag": "#RJ9RRQPVU",
+        "value": 2054
       },
       {
         "name": "someone",
@@ -75,16 +81,10 @@
         "value": 2054
       },
       {
-        "name": "OllieTurtle",
-        "role": "Elder",
-        "tag": "#RJ9RRQPVU",
-        "value": 2043
-      },
-      {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 2008
+        "value": 2022
       }
     ],
     "tenure": [
@@ -95,15 +95,15 @@
         "value": 10
       },
       {
-        "name": "Fullboat",
-        "role": "Elder",
-        "tag": "#8U2P0JPR",
-        "value": 10
-      },
-      {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
+        "value": 10
+      },
+      {
+        "name": "Fullboat",
+        "role": "Elder",
+        "tag": "#8U2P0JPR",
         "value": 10
       },
       {
@@ -131,9 +131,9 @@
         "value": 9
       },
       {
-        "name": "dez42",
-        "role": "Elder",
-        "tag": "#9Q9QRCPPU",
+        "name": "canavar",
+        "role": "Member",
+        "tag": "#P2U0PC2UU",
         "value": 8
       }
     ],
@@ -145,15 +145,21 @@
         "value": 14000
       },
       {
-        "name": "raquaza",
-        "role": "Co-Leader",
-        "tag": "#UL2V9QRG0",
-        "value": 14000
-      },
-      {
         "name": "IN73LL3G3NC3",
         "role": "Member",
         "tag": "#GQ0P00RP8",
+        "value": 14000
+      },
+      {
+        "name": "TDuck",
+        "role": "Elder",
+        "tag": "#PLCCYUQL",
+        "value": 14000
+      },
+      {
+        "name": "ryguy67",
+        "role": "Elder",
+        "tag": "#V8Q8PUL0U",
         "value": 14000
       },
       {
@@ -163,27 +169,21 @@
         "value": 14000
       },
       {
+        "name": "OllieTurtle",
+        "role": "Elder",
+        "tag": "#RJ9RRQPVU",
+        "value": 14000
+      },
+      {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
         "value": 14000
       },
       {
-        "name": "someone",
-        "role": "Member",
-        "tag": "#YPYR8C280",
-        "value": 14000
-      },
-      {
-        "name": "Kurd Paraw",
-        "role": "Member",
-        "tag": "#2G09Q20QC",
-        "value": 14000
-      },
-      {
-        "name": "GLAS-eyes1034",
-        "role": "Member",
-        "tag": "#VQCPLY0GR",
+        "name": "raquaza",
+        "role": "Co-Leader",
+        "tag": "#UL2V9QRG0",
         "value": 14000
       }
     ],
@@ -193,60 +193,60 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25623
+        "value": 25636
       },
       {
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 25582
+        "value": 25588
       },
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 14376
+        "value": 14381
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11965
+        "value": 11966
       },
       {
         "name": "dez42",
         "role": "Elder",
         "tag": "#9Q9QRCPPU",
-        "value": 10422
+        "value": 10423
       },
       {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
-        "value": 7313
+        "value": 7314
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6947
+        "value": 6951
       },
       {
         "name": "OllieTurtle",
         "role": "Elder",
         "tag": "#RJ9RRQPVU",
-        "value": 6564
+        "value": 6566
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 123.4,
-    "averageCollectionLevel": 1736.5,
-    "averageTrophies": 12249,
-    "averageWins": 4860,
+    "averageBadgeCount": 123.3,
+    "averageCollectionLevel": 1743.5,
+    "averageTrophies": 12205,
+    "averageWins": 4773,
     "averageYearsPlayed": 5.5,
     "medianTrophies": 14000,
-    "totalWins": 204104
+    "totalWins": 205247
   },
   "tenureDistribution": [
     {
@@ -258,7 +258,7 @@
       "label": "3-4.9 years"
     },
     {
-      "count": 6,
+      "count": 7,
       "label": "5-6.9 years"
     },
     {
@@ -272,7 +272,7 @@
       "label": "<9k"
     },
     {
-      "count": 4,
+      "count": 5,
       "label": "9k-10.9k"
     },
     {
