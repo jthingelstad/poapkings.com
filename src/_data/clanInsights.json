@@ -1,14 +1,14 @@
 {
   "clan": {
-    "clanScore": 132073,
+    "clanScore": 132103,
     "clanWarTrophies": 1720,
-    "donationsPerWeek": 2482,
+    "donationsPerWeek": 3569,
     "memberCount": 45,
     "name": "POAP KINGS",
     "openSlots": 5,
     "tag": null
   },
-  "generatedAt": "2026-12-30T00:15:01Z",
+  "generatedAt": "2026-12-31T00:15:01Z",
   "headlineStats": [
     {
       "detail": "22 members are at 14k+",
@@ -23,19 +23,19 @@
       "value": 16
     },
     {
-      "detail": "210.6K total wins across roster",
+      "detail": "210.9K total wins across roster",
       "key": "battleWins",
       "label": "Average Wins",
-      "value": 4681
+      "value": 4686
     },
     {
       "detail": "44 members at 1k+",
       "key": "collectionDepth",
       "label": "Average Collection Score",
-      "value": 1735.9
+      "value": 1738
     }
   ],
-  "latestSnapshotDate": "2026-12-29",
+  "latestSnapshotDate": "2026-12-30",
   "leaders": {
     "collection": [
       {
@@ -84,7 +84,7 @@
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 2022
+        "value": 2025
       }
     ],
     "tenure": [
@@ -131,9 +131,9 @@
         "value": 9
       },
       {
-        "name": "dez42",
-        "role": "Elder",
-        "tag": "#9Q9QRCPPU",
+        "name": "canavar",
+        "role": "Member",
+        "tag": "#P2U0PC2UU",
         "value": 8
       }
     ],
@@ -142,12 +142,6 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 14000
-      },
-      {
-        "name": "someone",
-        "role": "Member",
-        "tag": "#YPYR8C280",
         "value": 14000
       },
       {
@@ -163,15 +157,21 @@
         "value": 14000
       },
       {
-        "name": "sikander sidhu",
-        "role": "Elder",
-        "tag": "#JYRQ8U92C",
+        "name": "GLAS-eyes1034",
+        "role": "Member",
+        "tag": "#VQCPLY0GR",
         "value": 14000
       },
       {
-        "name": "L-Drxgo⚡",
+        "name": "TDuck",
         "role": "Elder",
-        "tag": "#2CY2RJL9G",
+        "tag": "#PLCCYUQL",
+        "value": 14000
+      },
+      {
+        "name": "Sandeep",
+        "role": "Elder",
+        "tag": "#UQ2R9RGVP",
         "value": 14000
       },
       {
@@ -181,9 +181,9 @@
         "value": 14000
       },
       {
-        "name": "GLAS-eyes1034",
-        "role": "Member",
-        "tag": "#VQCPLY0GR",
+        "name": "L-Drxgo⚡",
+        "role": "Elder",
+        "tag": "#2CY2RJL9G",
         "value": 14000
       }
     ],
@@ -193,60 +193,60 @@
         "name": "Aaqib Javed",
         "role": "Elder",
         "tag": "#2G2RPVPP",
-        "value": 25653
+        "value": 25655
       },
       {
         "name": "Fullboat",
         "role": "Elder",
         "tag": "#8U2P0JPR",
-        "value": 25599
+        "value": 25601
       },
       {
         "name": "Vijay",
         "role": "Co-Leader",
         "tag": "#C920YGLC2",
-        "value": 14425
+        "value": 14445
       },
       {
         "name": "sikander sidhu",
         "role": "Elder",
         "tag": "#JYRQ8U92C",
-        "value": 11973
+        "value": 11979
       },
       {
         "name": "dez42",
         "role": "Elder",
         "tag": "#9Q9QRCPPU",
-        "value": 10426
+        "value": 10427
       },
       {
         "name": "TDuck",
         "role": "Elder",
         "tag": "#PLCCYUQL",
-        "value": 7321
+        "value": 7323
       },
       {
         "name": "L-Drxgo⚡",
         "role": "Elder",
         "tag": "#2CY2RJL9G",
-        "value": 6972
+        "value": 6990
       },
       {
         "name": "OllieTurtle",
         "role": "Elder",
         "tag": "#RJ9RRQPVU",
-        "value": 6568
+        "value": 6575
       }
     ]
   },
   "metrics": {
-    "averageBadgeCount": 121.8,
-    "averageCollectionLevel": 1735.9,
-    "averageTrophies": 12128,
-    "averageWins": 4681,
+    "averageBadgeCount": 121.9,
+    "averageCollectionLevel": 1738,
+    "averageTrophies": 12136,
+    "averageWins": 4686,
     "averageYearsPlayed": 5.4,
     "medianTrophies": 13748,
-    "totalWins": 210637
+    "totalWins": 210855
   },
   "tenureDistribution": [
     {
