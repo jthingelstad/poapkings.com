@@ -20,14 +20,14 @@ extraScript: /members-promo.js
 {%- set elderFloor = (memberCount * 0.20) | round -%}
 {%- set elderCeil = (memberCount * 0.30) | round -%}
 {%- set elderTarget = ((elderFloor + elderCeil) / 2) | round -%}
-{%- set promoSubject = 'POAP KINGS #' + site.clanTag + ' · War-focused clan with real culture · ' + minTrophies + ' trophies · ' + memberCount + '/50 members' -%}
-{%- set promoBody = 'POAP KINGS (#' + site.clanTag + ') is recruiting — a war-focused Clash Royale clan with real structure. ' + memberCount + ' members, ' + latest.count12000Plus + ' players at 12k+ trophies, ' + latest.count14000Plus + ' sitting at 14,000, and ' + winsK + 'K+ career wins across the roster. Public roster and clan data, a Free Pass Royale program that rewards the highest-ranked eligible war player, and a culture that actually remembers who shows up. ' + minTrophies + ' trophy minimum. See us at ' + site.url -%}
+{%- set promoSubject = 'POAP KINGS #' + site.clanTag + ' · War-focused clan · ' + minTrophies + ' trophies · ' + memberCount + '/50 members' -%}
+{%- set promoBody = 'POAP KINGS (#' + site.clanTag + ') is recruiting! We\'re a war-focused Clash Royale clan. ' + memberCount + ' members, ' + latest.count12000Plus + ' players at 12k+ trophies, ' + latest.count14000Plus + ' sitting at 14,000, and ' + winsK + 'K+ career wins across the roster. Our roster and stats are public, and every season the highest-ranked eligible war player gets a free Pass Royale. ' + minTrophies + ' trophy minimum. See us at ' + site.url -%}
 
 <div class="pk-members-backdrop">
 <div class="pk-page pk-page--mid pk-page-shell">
   <div class="pk-members-badge">Members Zone</div>
   <h1 class="pk-members-title">Welcome, KING.</h1>
-  <p class="pk-members-intro">Your hub for getting connected. Two things matter most: get into Discord, and connect with leadership so you are ready to receive a Free Pass Royale if you are eligible and win.</p>
+  <p class="pk-members-intro">Do these two things first. Join our Discord, and friend King Thing so we can send you a Free Pass Royale if you win and you're eligible.</p>
 
   <div class="pk-grid-2 pk-members-cards">
     {{ infoCard('Primary', 'Join our Discord', 'Announcements, deck talk, and war coordination all happen here. Set your nickname to your Clash Royale name so we know who you are.', site.discordUrl, 'Open Discord', 'purple', true) }}
@@ -40,7 +40,7 @@ extraScript: /members-promo.js
     <div>
       <span class="pk-email-card__kicker">Not on Discord? No problem.</span>
       <h2 class="pk-email-card__title">Get the clan's week from Elixir</h2>
-      <p class="pk-email-card__copy">With an Elixir account you get one digest: the people you follow and the clan's week, with the war in it, on Monday or every day. Accounts are free, and every kind of email is a switch you can turn off.</p>
+      <p class="pk-email-card__copy">With an Elixir account you get one email about the people you follow and the clan's week, including the war. Pick Mondays or every day. Accounts are free, and you can turn off any email you don't want.</p>
       {{ actionLink('https://elixir.poapkings.com/signin?signup', 'Create an Elixir account ↗', 'gold', 'members.elixir-request', true) }}
     </div>
   </article>
@@ -48,20 +48,19 @@ extraScript: /members-promo.js
   <section class="pk-members-recognition">
     <div>
       <span class="pk-eyebrow pk-eyebrow--gold">Season standings</span>
-      <h2>Recognition that sticks.</h2>
-      <p>War Champ, Iron King, Rookie MVP and Donation Champ are earned from completed season data. Standings and honors are on our clan page on Elixir.</p>
+      <h2>Who had a great season?</h2>
+      <p>When a season ends, we name the War Champ, Iron Kings, Rookie MVPs and Donation Champs. Standings and honors are on our clan page on Elixir.</p>
     </div>
     <a class="pk-action pk-action--outline" href="https://elixir.poapkings.com/clan/J2RGCRVG/standings">See the standings on Elixir →</a>
   </section>
 
   <!-- how elder works -->
   <section class="pk-section">
-    {{ sectionHeading('How Elder works', 'Participation, not prestige') }}
-    <p class="pk-promo-intro">Elder is earned by playing, and every input is something you
-      control. Nothing here rewards trophies, card levels, or the Ranked league you
-      reach. Elders should be <strong>20–30% of the clan</strong> — at {{ memberCount }} members
-      that is <strong>{{ elderFloor }}–{{ elderCeil }}</strong>, and we aim at
-      <strong>{{ elderTarget }}</strong>, the middle of the range rather than the bottom.</p>
+    {{ sectionHeading('How Elder works', 'How to earn it') }}
+    <p class="pk-promo-intro">You earn Elder by playing and donating. Trophies, card levels and your
+      Ranked league don't count. Elders should be <strong>20–30% of the clan</strong> — at {{ memberCount }} members
+      that is <strong>{{ elderFloor }}–{{ elderCeil }}</strong>, and we aim for
+      <strong>{{ elderTarget }}</strong>.</p>
     <div class="pk-grid-2 pk-setup-grid">
       {%- set elderSteps = [
         { n: '1', title: 'Who is considered',
@@ -69,9 +68,9 @@ extraScript: /members-promo.js
         { n: '2', title: 'What is scored',
           body: 'Three things, each ranked against the clan\'s other members and Elders. Clan Wars is 70% of your score: war decks played out of the decks asked for over the last four war weeks. Ranked battles are 15% and donations are 15%, both over the last four weeks. Doing none of something scores zero for it.' },
         { n: '3', title: 'How many Elders',
-          body: 'Two players too close to separate can both get in, up to ' + elderCeil + '. If nobody has earned it the count simply sits lower: nobody is promoted to hit a number. Sitting above the target is safe: the badge is lost by falling below all three minimums, or by being clearly out-ranked. A near-tie keeps the current Elder, unless the member challenging them has been in the clan longer. Time served never earns Elder on its own, but it settles a close call.' },
-        { n: '4', title: 'Sustained, not a snapshot',
-          body: 'Elixir reviews the clan when each war week closes. It takes three qualifying reviews before a promotion even reaches leadership, who make the final call. Going the other way, missing the minimums costs the badge after two reviews; losing it to a higher-ranked member takes three.' }
+          body: 'Two players too close to separate can both get in, up to ' + elderCeil + '. If nobody has earned it, we\'ll have fewer. We don\'t promote anyone to hit a number. You won\'t lose Elder because there are too many. You lose it if you fall below all three minimums, or if another member is clearly ahead of you. If it\'s close, the current Elder keeps it, unless the other member has been in the clan longer. Time in the clan doesn\'t earn Elder on its own, but it settles a close call.' },
+        { n: '4', title: 'It takes a few weeks',
+          body: 'Elixir reviews the clan when each war week closes. You need to qualify in three reviews before a promotion goes to leadership, and they make the final call. You lose Elder after two reviews below the minimums, or three reviews behind a higher-ranked member.' }
       ] -%}
       {%- for e in elderSteps %}
       {{ numberedCard(e.n, e.title, e.body) }}
@@ -84,8 +83,8 @@ extraScript: /members-promo.js
 
   <!-- promo tools -->
   <section class="pk-section">
-    {{ sectionHeading('Promote the clan', 'Plug-and-play pitches') }}
-    <p class="pk-promo-intro">Copy-ready recruiting copy. Use the <strong>subject</strong> when a title is needed (e.g. Reddit); the <strong>body</strong> stands on its own anywhere else (e.g. Discord).</p>
+    {{ sectionHeading('Promote the clan', 'Help us recruit') }}
+    <p class="pk-promo-intro">Copy this and post it. Use the <strong>subject</strong> if you need a title, like on Reddit. On Discord you only need the <strong>body</strong>.</p>
     <div class="pk-promo-panel">
       {{ promoField('Subject', 'promoSubject', promoSubject) }}
       {{ promoField('Body', 'promoBody', promoBody, true) }}
