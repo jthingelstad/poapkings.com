@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: POAP KINGS | A Clash Royale Clan with Proof
-description: "POAP KINGS — a Clash Royale clan built on active, positive play and a roster deep enough to prove it. We publish our data so serious players can see who they're joining."
+description: "POAP KINGS is an active, friendly Clash Royale clan. Our whole roster and our stats are public, so you can see who you'd be joining."
 navActive: home
 mainId: top
 supercellDisclaimer: true
@@ -26,7 +26,7 @@ ogImageHeight: 1000
     <div>
       <span class="pk-eyebrow">Clan Tag&nbsp;&nbsp;<span class="pk-mono-gold">#{{ site.clanTag }}</span></span>
       <h1 class="pk-home-title">POAP<br>KINGS</h1>
-      <p class="pk-home-lede">A <a href="https://clashroyale.com" target="_blank" rel="noreferrer">Clash Royale</a> clan built on active, positive play — and a roster deep enough to prove it. We publish our data so serious players can see exactly who they're joining.</p>
+      <p class="pk-home-lede">We're an active, friendly <a href="https://clashroyale.com" target="_blank" rel="noreferrer">Clash Royale</a> clan. Our whole roster and our stats are public, so you can see who you'd be joining.</p>
       <div class="pk-home-actions">
         {{ actionLink('/roster/', 'See the roster', 'purple', 'home.see-roster') }}
         {{ actionLink('/data/', 'Explore the data', 'outline', 'home.explore-data') }}
@@ -46,7 +46,7 @@ ogImageHeight: 1000
         {%- set heroStats = [
           { label: 'Clan Trophies', value: clan.clanScore | formatNumber, detail: 'Across all ' + memberCount + ' members' },
           { label: 'Avg Trophies', value: avgTrophies | formatNumber, detail: (clan.totalTrophies | formatNumber) + ' total' },
-          { label: 'Donations / week', value: clan.donationsPerWeek | formatNumber, detail: 'Whole-clan generosity' },
+          { label: 'Donations / week', value: clan.donationsPerWeek | formatNumber, detail: 'Cards from the whole clan' },
           { label: 'Career Wins', value: totalWins | formatNumber, detail: (avgWins | formatNumber) + ' avg per member' }
         ] -%}
         {%- for s in heroStats %}
@@ -115,8 +115,8 @@ ogImageHeight: 1000
   <section class="pk-home-recognition pk-home-recognition--pointer" aria-labelledby="home-recognition-title">
     <div class="pk-home-recognition__intro">
       <span class="pk-eyebrow pk-eyebrow--gold">Season standings</span>
-      <h2 id="home-recognition-title">The clan remembers who showed up.</h2>
-      <p>Recognition is earned from completed season data—not vibes, favorites, or a provisional leaderboard. Standings and honors are on our clan page on Elixir.</p>
+      <h2 id="home-recognition-title">Who had a great season?</h2>
+      <p>When a season ends, we name the War Champ, Iron Kings, Rookie MVPs and Donation Champs. Standings and honors are on our clan page on Elixir.</p>
       <a href="https://elixir.poapkings.com/clan/J2RGCRVG/standings">See the standings on Elixir →</a>
     </div>
   </section>
@@ -150,7 +150,7 @@ ogImageHeight: 1000
     <article class="pk-mini-panel">
       <span class="pk-micro-label">The backbone of the clan</span>
       <h3 class="pk-mini-panel__title">Our Elders</h3>
-      <p class="pk-mini-panel__copy">Earned through wars, ranked, and generosity.</p>
+      <p class="pk-mini-panel__copy">They earned it with wars, ranked and donations.</p>
       <ol class="pk-elder-list">
         {%- for l in elders | take(6) %}
         <li class="pk-elder-list__item">
@@ -165,15 +165,15 @@ ogImageHeight: 1000
 
   <!-- why join -->
   <section class="pk-section pk-section--spacious">
-    {{ sectionHeading('Why join', 'Not just another clan') }}
+    {{ sectionHeading('Why join', "What it's like here") }}
     <ol class="pk-grid-3 pk-reasons">
       {%- set reasons = [
-        { num: '01', title: 'Proof, not hype', body: "Our full roster and clan stats are public and refreshed daily. See exactly who you're joining before you apply — most clans ask you to just trust them." },
-        { num: '02', title: 'Structure you can see', body: 'Elder is earned through participation you control — wars, ranked, donations — reviewed every war week, and members can see where they stand. No favoritism, no guessing.' },
-        { num: '03', title: 'Real, clan-funded rewards', body: 'Each season\'s top war point earner is named War Champ. The highest-ranked eligible player receives a gifted Pass Royale through Supercell ID — an actual reward for showing up, not just a leaderboard badge.' },
-        { num: '04', title: 'Generosity is the flex', body: 'Cards donated every week by the whole clan, with Elders leading by example. Post a request and it fills fast — your upgrades never stall waiting on the clan.' },
-        { num: '05', title: 'We build our own tools', body: 'POAP KINGS built Elixir, where players follow their friends and their clan in Clash Royale and our leaders run the clan, and Elixir Drop, our card-cost trainer. Almost no clan ships its own software.' },
-        { num: '06', title: 'Veteran, drama-free culture', body: 'A veteran roster with real staying power. Wars encouraged, not required — good vibes, and real life always comes first.' }
+        { num: '01', title: "See who you're joining", body: 'Our full roster and clan stats are public and updated every day, so you can look us over before you apply.' },
+        { num: '02', title: 'You can earn Elder', body: 'Play wars, play ranked and donate. We review it every war week, and members can see where they stand.' },
+        { num: '03', title: 'A Pass Royale every season', body: 'The player with the most war points is our War Champ. The highest-ranked eligible player gets a Pass Royale through Supercell ID, paid for by the clan.' },
+        { num: '04', title: 'We donate a lot', body: 'The whole clan donates cards every week, and our Elders lead the way. Post a request and it fills fast.' },
+        { num: '05', title: 'We build our own tools', body: 'We made Elixir, where you can follow your friends and your clan, and where our leaders run ours. We also made Elixir Drop, a game for learning card costs.' },
+        { num: '06', title: 'No drama', body: "A lot of us have played for years. We'd love you to play wars, but you don't have to. Real life comes first." }
       ] -%}
       {%- for r in reasons %}
       <li class="pk-reason">
